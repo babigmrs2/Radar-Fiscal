@@ -1,6 +1,210 @@
 [
   {
     "id": 1,
+    "titulo": "Contabilidades enfrentam dificuldades na contratação para Reforma Tributária",
+    "resumo": "Pesquisa aponta dificuldade de contratação em 87% dos escritórios de São Paulo e mostra como a Reforma Tributária afeta equipes e salários. Leia mais em https://www.contabeis.com.br/noticias/81371/contabilidades-enfrentam-dificuldades-na-contratacao-para-reforma-tributaria/",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "SP",
+    "impacto": "baixo",
+    "fonte": "Portal Contabeis",
+    "link": "https://www.contabeis.com.br/noticias/81371/contabilidades-enfrentam-dificuldades-na-contratacao-para-reforma-tributaria/",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 2,
+    "titulo": "Revenda de veículos usados na reforma: crédito presumido do art. 171 da LC 214 e questões em aberto - Consultor Jurídico",
+    "resumo": "Revenda de veículos usados na reforma: crédito presumido do art. 171 da LC 214 e questões em aberto Consultor Jurídico",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2k3cjI0UGppelpZbUhkSF9xQkR6ZkpqZTZzTkxNZGpudXRabWlBQVcwQ3gwbDN3aEF3U0V4UVItcXh0bE1xOWhZVFRRNnhibzR0ME5oUkM2My1zNXZ5ODFaNFJSd0NrLVJIVWhYRVZPMnBxdF8wVlh3dWRrMV9nLXF3NnUxMTljRHF3?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 3,
+    "titulo": "Alíquota de 11,3% da CBS surpreende mercado e pode elevar impostos para empresas, explica advogado - Canal MyNews",
+    "resumo": "Alíquota de 11,3% da CBS surpreende mercado e pode elevar impostos para empresas, explica advogado Canal MyNews",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "alto",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR1hHSGo1QkUyTEdPY0hSWHFyRzVTY2x1RU5Jdjg2enpZT0FRMGFfck9fQ3Z1TUxGa2RLTnYtaG1FNkVtaTRTQnJiWnNlT3ZkcUJiaS1kejduODUyRm9NeVhJTFFrZUNBN2JaRXlSTmVXZF9vVVhNWUMzVmZ0ZmV4dTVmcG02WG9MSUZSZmk5SC1GN3p1RnBsRmZ2cndfZDBxbGF2UjdSZGlmZy1xbHFLNkxueEFBY2pGOVItOGNn?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 4,
+    "titulo": "Senado discute alíquota de 11,3% da CBS e enfrenta pressão por redução - Gazeta do Paraná",
+    "resumo": "Senado discute alíquota de 11,3% da CBS e enfrenta pressão por redução Gazeta do Paraná",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "PR",
+    "impacto": "alto",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejFUWGxQSm1Hb3NYekJWQkp5Z3hfR1dpa3g4cEoxMjBXN2tPeDhlQnh6d0ZIUmk4NVRxYXdNTnR5ZHhBbDJNUGNYWXFOY2d4MzJkWWgwWG5PTENjYWg4WFZDRF9lSE1LVG9EdDA3N2RuaTNteHBnQW1nNnNCX2ZINl92bzRjNUtkS3FxNjEwMDVGOWFCQ0dLcjNGbGVJSGVGUW15TkxJcER2QQ?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 5,
+    "titulo": "Reforma tributária muda disputa em venda de tecnologia - CartaCapital",
+    "resumo": "Reforma tributária muda disputa em venda de tecnologia CartaCapital",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVE1KVmdRdjFxYmw5U2l3dFhiWm5ILXBMQXBMckNTWGJWRGpDczF2UllDNmFQOGxJNWVYSS1ZaWlBMmp1eVVLb094UGxobWthc0FPNkZ5VU80NzRLZlM1ampKRmM2YlNGdXg4OFJCdXk5LXk2cHlBb2VuU1VLckdQX1g2dFZ1ZFBXOGtPZEFPcXllVlNuVWpr?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 6,
+    "titulo": "FecomercioSP pede ao Senado revisão da alíquota de 11,3% da CBS - Brasil Inovador",
+    "resumo": "FecomercioSP pede ao Senado revisão da alíquota de 11,3% da CBS Brasil Inovador",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "alto",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcDdrN3FFX0ZZWHVKOUhtNlpSdkdrcndkVldySnRZSEwxeFRKWmtBZmJVT1phUDZPVklWUEhaLUdoVmdXdHJTRENnbm8tbEpqRnhGVlBXdHJQVnhaM1lLWlJ6dWh6Ymh4RUl3cW4yZjlsVS1NQloxRkdhd2NlUVNoM0ItM3pJWnhvZFFoLTdMQmtOZFZPTW9B?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 7,
+    "titulo": "Em artigo publicado no Rota Jurídica, o advogado Eder Gomes, sócio do ABR Advogados, analisa os desafios enfrentados pelas empresas na utilização desses incentivos, os riscos para o planejamento tributário e os impactos da Reforma Tributária sobre os - Instagram",
+    "resumo": "Em artigo publicado no Rota Jurídica, o advogado Eder Gomes, sócio do ABR Advogados, analisa os desafios enfrentados pelas empresas na utilização desses incentivos, os riscos para o planejamento tributário e os impactos da Reforma Tributária sobre os Instagram",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03TndQd0NYdkxvTkVHaXBvVXhObXk0bzFER3hLWkMwd2xZR3NCcVluRlItcnByeGNVRVF5VHM1cUh1Q1hFbXdvRGpLOTFUQkJNcFE?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 8,
+    "titulo": "CBS pode começar em 11,3% em 2027; Senado corre contra o prazo para definir taxa - GYN Noticias",
+    "resumo": "CBS pode começar em 11,3% em 2027; Senado corre contra o prazo para definir taxa GYN Noticias",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmNWVjNJTzRxcXRwWExOY3BpLXNMcHpFUmhWQlU5X0VfVGpTM2ExdzdNLWVNbGhLTUcyVFpCMVB3Zk1ZTUpNbGIyM0lTZEU5QmJTcHB2SFE5MTIxUjBMZlRjUVpSYjZTU25fd0FxU3F3MHhfU2Z1d0R4Rm1OaWlyUzlpM08xc1g5SlNldFFobl8zUjBZMmFBS0pLVTRUQmRZX1IzbkEyNy1rVTNDbWtTN2pNRjNLV096TDBpRVpZNA?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 9,
+    "titulo": "Como revisar contratos de soja antes de aceitar repasse de IBS e CBS - Agronews",
+    "resumo": "Como revisar contratos de soja antes de aceitar repasse de IBS e CBS Agronews",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EOWRDcTRscmNBMk8zRGlmc0U5WUphUkQ3ZWJNUTVDSGRLdjFFMFpBd3BPdl8ycDhzWk5nbUJTZWt1dE1LbURpSEdnTEFOZ0h3bG9wMXRZWnBlTlZCZjNCUE81dFZSUnM2ZlBlMU81X18?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 10,
+    "titulo": "Jorginho Mello discute investimentos em energia e fornecimento de fertilizantes com a QatarEnergy - Governo de Santa Catarina",
+    "resumo": "Jorginho Mello discute investimentos em energia e fornecimento de fertilizantes com a QatarEnergy Governo de Santa Catarina",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "SC",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Santa Catarina",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWlNb3VsTWtEZjBMeUg5aUhUQS1Jc21qUHUzcFpjaUNuck5LY2V3aWl3YnFJbHNON1RnbkxpX2JFcGJDTzF6aE00N3hEWWY2THliankyY0gzcnFuckVKdUdEVmp0ZDRpWUItc2lTWFVFSkhjUmE1blZiZF80eFQtbjRtdlJKV2RaQ1Z5aFJQWmhSdzBqQlRvR1BYekFWS1ZJWkJHb1Y5ZnlzQmZEbC1vNk5XVGZ5RmFxcDhGSHJaUTBGNDA?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 11,
+    "titulo": "Jorginho Mello trata com a QatarEnergy de fertilizantes, gás e energia eólica e convida comitiva do Catar a visitar SC em 2027 - Deolhonailha",
+    "resumo": "Jorginho Mello trata com a QatarEnergy de fertilizantes, gás e energia eólica e convida comitiva do Catar a visitar SC em 2027 Deolhonailha",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "SC",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Santa Catarina",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUlBQkt2cU1Hb2w0WGZ5eVJVRjBQLTZ6RHBDLTRob0JBM01TRmE4TTJBM3hxc2pRNHhmYUNKQlpwZ2JMVmd5Y0NEazVuSW85eVNvblRPSjRTS05MVEMxRHhPcmoxOVdDeEplY3Zyd3MtbkRnTlZTTjhEUGNRX0lESjBrYTg0VXhpYm9iY05Vd3l2TC1MaDIwODdtaVNCaEdxMFNKb3dtX0kySVFBZ1E?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 12,
+    "titulo": "Santa Catarina negocia com gigante do Catar para ampliar acesso a fertilizantes e atrair investimentos - Agora Floripa",
+    "resumo": "Santa Catarina negocia com gigante do Catar para ampliar acesso a fertilizantes e atrair investimentos Agora Floripa",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "SC",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Santa Catarina",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUjNUWlZNVXg5YUc2SndjOTlic1N4Uk1pdGUzV1hvMTliN2VYeGgxUFZxa1pWenN1dVRuSmQ4Y3JKVDdBZUN6cmVSUEpHcm84elFHc3VjNmxHZlBaV1NPRDdnLUpVR0F3Q3J1N3Q3QUVyT2JMUTh4NWswMEpRZE9ya0RfWC1ZOGd0VFhLVVJRcWJTY2R5UWZyWVhlNUdxRk1RWllhMkNveE51MDdYems5R2p4RWtWZVNKU3Q5QVdpdXg2ZDBSTlVIdUtmWQ?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 13,
+    "titulo": "SC discute energia e fertilizantes com a QatarEnergy - Real News",
+    "resumo": "SC discute energia e fertilizantes com a QatarEnergy Real News",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "SC",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Santa Catarina",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjkyM0tUNTdxeHA0SFFwX1lBRWZlbUJjWU1lNU5NUXJQeHJhT1ljUlNKejkyV2FaRDBiQWQtaE5LQVZVUTNsLVlJT1hjT0o3QjFRZ0x4M0lPdS1SZGdCMG9tYndRNkdadFQ5Zl9WeDBzcU1mWEhZUmpleWR4Y3FGVWo0dEFNZ1lzUndPQnlZbUlVUdIBkgFBVV95cUxORjkyM0tUNTdxeHA0SFFwX1lBRWZlbUJjWU1lNU5NUXJQeHJhT1ljUlNKejkyV2FaRDBiQWQtaE5LQVZVUTNsLVlJT1hjT0o3QjFRZ0x4M0lPdS1SZGdCMG9tYndRNkdadFQ5Zl9WeDBzcU1mWEhZUmpleWR4Y3FGVWo0dEFNZ1lzUndPQnlZbUlVUQ?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 14,
+    "titulo": "Jorginho Mello discute investimentos em energia e fornecimento de fertilizantes com a QatarEnergy - Jornal Folha do Litoral",
+    "resumo": "Jorginho Mello discute investimentos em energia e fornecimento de fertilizantes com a QatarEnergy Jornal Folha do Litoral",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "SC",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Santa Catarina",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFFjWVRRTEo1TFRCNkdxbFFJbzE2N1JYT2VFMFhBb0EtU0Y2d3RhUldVNjlmRHI3cDk5M2IwbmFpcHczc2dWSnA0Sk4xRVhtM2dabTJ0d1J5VDBaaDRYR3pOdEFXV1Y4aHZVVkdpQVZmbUZFenVqeU9ESkFXQ3hHTUlhTmZ6UzJWVkFOQ0FHV2ZkTy1oaUlPMk1feXJGNXdvQUFmQVNIWGRFeFF0NERSN1RjU1gtNm1NMXdpNTBPTU5rRHNpd2xxYVVfcGE?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 15,
+    "titulo": "SC discute energia e fertilizantes com a QatarEnergy - Real News",
+    "resumo": "SC discute energia e fertilizantes com a QatarEnergy Real News",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "SC",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Santa Catarina",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbjM1WnFkTl9JbVB6dmdWZjNHcEZrOW9ETkd5Q2ZoTVBLMW9FZEtWY1ViOFQ1c0J1bm1aOThRdlVMdkVxZ1dlMUxQU2pXcWxiWFVDSUNPV0xoTWdFR2ZPNG93eVZmMUVXaGFpTlpTNzU0RDJSX0Nzc1NVUERSSHcyakxtcTNNeVZSZUV1c2dIWndtejNGQm5YUVNWeHpvR2xMd1lYRlN6bmNqeXozZW85dXBOUldGcC15c0VyaGE5Yw?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 16,
+    "titulo": "Projeto prevê R$ 1,7 bilhão por ano para ampliar produção de fertilizantes - Gazeta do Paraná",
+    "resumo": "Projeto prevê R$ 1,7 bilhão por ano para ampliar produção de fertilizantes Gazeta do Paraná",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "PR",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Parana",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzBCdWFiMWdVZWdrdERoaWs1VUxCX0F3aHFYck1yay1ab0VqRGFlQUplc3RRUmdVd2JjWHNyb3ZJZlZ3ZVhVdXNYb000RzZwUWZoUkV2Vi1RN1ExVjJuNklOamIwVmdQVk1vRVdrT1o0YTRhaVhvbjZLWVVBa0p0UUlYSkVROExyWlVzbXJ3dTBrOFZUUUNhQzJYVzFTdXR4MUQ5TGpiS2Nxa00?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 17,
+    "titulo": "Entregas de fertilizantes em Minas Gerais caíram 18% nos nove primeiros meses de 2026 - Diário do Comércio",
+    "resumo": "Entregas de fertilizantes em Minas Gerais caíram 18% nos nove primeiros meses de 2026 Diário do Comércio",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "MG",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Minas Gerais",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTm9vbkpoVjRrWVBFeGVQZjU4TDNYZHFyeE1sX3Z3Y1VjMkxBWHdab05NR2JBLVBHOHhicWZfNWJIbVlkZDY4VXEyd3lacmxyRmFMSmtyOUJxb25MRDJnV2tHX2NEQkRRYlJXeVVsV2hSUlpXalZWNWI4TC1MY1BYVkdkdw?oc=5",
+    "data": "2026-12-06"
+  },
+  {
+    "id": 18,
     "titulo": "CNPJ em 2027: quem deve se cadastrar e quais são as dispensas",
     "resumo": "Veja quais pessoas físicas estão sujeitas ao CNPJ em 2027, as condições para nanoempreendedores e outras dispensas previstas nas regras do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81474/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
     "setor": "geral",
@@ -12,7 +216,7 @@
     "data": "2026-12-05"
   },
   {
-    "id": 2,
+    "id": 19,
     "titulo": "Reforma tributária exige preparo além da área fiscal",
     "resumo": "Reforma tributária desafia empresas a revisar caixa, contratos, sistemas e processos; veja os pontos de atenção para a transição. Leia mais em https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/",
     "setor": "geral",
@@ -24,7 +228,7 @@
     "data": "2026-12-05"
   },
   {
-    "id": 3,
+    "id": 20,
     "titulo": "Cashback da reforma: aposentado sozinho pode ficar de fora",
     "resumo": "Aposentado que mora sozinho e recebe um salário mínimo pode não ter direito ao cashback da reforma tributária por superar o limite de renda por pessoa. Leia mais em https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/",
     "setor": "geral",
@@ -36,7 +240,7 @@
     "data": "2026-12-05"
   },
   {
-    "id": 4,
+    "id": 21,
     "titulo": "CNPJ técnico: veja regras para profissionais autônomos",
     "resumo": "CNPJ técnico será exigido de profissionais autônomos contribuintes do IBS e da CBS a partir de 2027. Veja quem deve emitir nota fiscal e como se preparar. Leia mais em https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/",
     "setor": "geral",
@@ -48,7 +252,19 @@
     "data": "2026-12-05"
   },
   {
-    "id": 5,
+    "id": 22,
+    "titulo": "Alíquota da CBS preocupa setor e FecomercioSP pede revisão - Portal ABC do ABC",
+    "resumo": "Alíquota da CBS preocupa setor e FecomercioSP pede revisão Portal ABC do ABC",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "alto",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lQzhxUHljNXMtalMzLUc3OHVLZVY2U3JKTkphRDMzanJfaV9fNHB4dkZEVVhMTENuWnU0T1NkZGJha1JHbHp5ckYzbDhmYUR0UGc4bUFhZlJSQlRydGRpaV9RM0xuRzlhM1ZqMHl0MUg0dGxXckVsazVMVUpmSUE?oc=5",
+    "data": "2026-12-05"
+  },
+  {
+    "id": 23,
     "titulo": "A CBS vai ser adiada para 2028? - Rota Jurídica",
     "resumo": "A CBS vai ser adiada para 2028? Rota Jurídica",
     "setor": "geral",
@@ -60,7 +276,7 @@
     "data": "2026-12-05"
   },
   {
-    "id": 6,
+    "id": 24,
     "titulo": "Decreto fixa alíquota da CBS na data da venda de imóvel na planta - Paraíba Business",
     "resumo": "Decreto fixa alíquota da CBS na data da venda de imóvel na planta Paraíba Business",
     "setor": "geral",
@@ -72,7 +288,7 @@
     "data": "2026-12-05"
   },
   {
-    "id": 7,
+    "id": 25,
     "titulo": "Reforma Tributária: supermercados pedem adiamento da CBS para 2028 - Movimento Econômico",
     "resumo": "Reforma Tributária: supermercados pedem adiamento da CBS para 2028 Movimento Econômico",
     "setor": "geral",
@@ -84,7 +300,7 @@
     "data": "2026-12-05"
   },
   {
-    "id": 8,
+    "id": 26,
     "titulo": "Receita identifica 72 mil empresas com ausência ou preenchimento parcial de CBS e IBS em notas fiscais - Gazeta da Semana",
     "resumo": "Receita identifica 72 mil empresas com ausência ou preenchimento parcial de CBS e IBS em notas fiscais Gazeta da Semana",
     "setor": "geral",
@@ -96,7 +312,7 @@
     "data": "2026-12-05"
   },
   {
-    "id": 9,
+    "id": 27,
     "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos - AJN1",
     "resumo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos AJN1",
     "setor": "geral",
@@ -108,7 +324,7 @@
     "data": "2026-12-05"
   },
   {
-    "id": 10,
+    "id": 28,
     "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
     "resumo": "Resumo nao disponivel na fonte original.",
     "setor": "geral",
@@ -120,19 +336,7 @@
     "data": "2026-12-04"
   },
   {
-    "id": 11,
-    "titulo": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
-    "resumo": "Seis em cada 10 solicitações de opção pelo Simples Nacional realizadas por microempresas (ME) e empresas de pequeno porte (EPP) foram aceitas pela Receita Federal. No total, 376 mil pedidos de adesão ao regime simplificado de recolhimento de tributos (de um total de 657 mil) fora",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Sebrae Nacional",
-    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 12,
+    "id": 29,
     "titulo": "Reforma tributária: 5 cuidados para empresas em 2027",
     "resumo": "Veja cinco medidas para preparar a empresa para a reforma tributária em 2027, revisar contratos e preços, organizar créditos e ajustar o fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/",
     "setor": "geral",
@@ -144,7 +348,7 @@
     "data": "2026-12-04"
   },
   {
-    "id": 13,
+    "id": 30,
     "titulo": "Reforma Tributária muda operações de tecnologia em 2027",
     "resumo": "Reforma Tributária pode alterar custos, contratos e operações de importação e exportação de tecnologia com o avanço do IVA Dual a partir de 2027. Leia mais em https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/",
     "setor": "geral",
@@ -156,7 +360,7 @@
     "data": "2026-12-04"
   },
   {
-    "id": 14,
+    "id": 31,
     "titulo": "GO: Produtor rural pessoa física já pode solicitar inscrição no CNPJ",
     "resumo": "Cadastro será obrigatório em 2027 para produtores enquadrados como contribuintes do IBS e da CBS , conforme critérios de faturamento e opção tributária. Leia mais em https://www.contabeis.com.br/noticias/81501/go-produtor-rural-pessoa-fisica-ja-pode-solicitar-inscricao-no-cnpj/",
     "setor": "agronegocio",
@@ -168,55 +372,7 @@
     "data": "2026-12-04"
   },
   {
-    "id": 15,
-    "titulo": "Reforma Tributária: quem pode entrar no Programa de Conformidade Tributária",
-    "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Entenda como o Programa Nacional de Conformidade Tributária prevê garantias para contribuintes de boa-fé durante a transição para IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81473/reforma-tributaria-quem-pode",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Portal Contabeis",
-    "link": "https://www.contabeis.com.br/noticias/81473/reforma-tributaria-quem-pode-entrar-no-programa-de-conformidade-tributaria/",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 16,
-    "titulo": "Cooperativas têm novo prazo para optar pelo regime de IBS e CBS",
-    "resumo": "Prazo para cooperativas formalizarem opção pelo regime específico de IBS e CBS foi prorrogado para 15 de dezembro de 2026. Leia mais em https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Portal Contabeis",
-    "link": "https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 17,
-    "titulo": "Imposto Seletivo: entenda o que muda em 2027 - Senado Federal",
-    "resumo": "Imposto Seletivo: entenda o que muda em 2027 Senado Federal",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2Y5LW1qMXRCNlFoR0p5M0tvbTBycjZBeUMyV2dmWUxkZUJaMGV2TzNkbHdpdHBiLUdtNEJ5MTlXSzV5LU16bUdUXzJ3WGUzMGhQNlZBRWE3Z0dFTUFfY1NwMzhXanpuaTRCUjl0T1g3dGdsZm9BalRKX2RlWWd4dThURXFLQWZ2c1h1dV95cHhCR09SbDBfRGJvVkNIN2pkTTZiRFFKTQ?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 18,
-    "titulo": "TCU aprova por unanimidade metodologia da CBS para 2028 - JOTA Info",
-    "resumo": "TCU aprova por unanimidade metodologia da CBS para 2028 JOTA Info",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcS1uM2U0YXBnWGxJRlBHcVNWemZyYU9ocFFDVGdsbno1cXJwN3RYTElkMGoyUUZqeWxRZnpoNmlYVWJMTWwyYzVBTC1zdUdRamtFVmF1c2RON2V5QkhTeVI5MDUzMUpITEpnMlVBTlZWcmdyRGZTdy10VmlMUmxHRWNBWVo2clpGbmQyREpzUjl2azdFYWRBY2IzbGU1b29DZ0pJZ3MweWlxNU43RXpReGpuUWp2QQ?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 19,
+    "id": 32,
     "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE - Senado Federal",
     "resumo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE Senado Federal",
     "setor": "geral",
@@ -228,19 +384,19 @@
     "data": "2026-12-04"
   },
   {
-    "id": 20,
-    "titulo": "FecomercioSP defende revisão da alíquota da CBS e cobra mais transparência na definição do cálculo - FecomercioSP",
-    "resumo": "FecomercioSP defende revisão da alíquota da CBS e cobra mais transparência na definição do cálculo FecomercioSP",
+    "id": 33,
+    "titulo": "Imposto Seletivo: entenda o que muda em 2027 - Senado Federal",
+    "resumo": "Imposto Seletivo: entenda o que muda em 2027 Senado Federal",
     "setor": "geral",
     "esfera": "reforma",
     "uf": null,
-    "impacto": "alto",
+    "impacto": "baixo",
     "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaEdRb1VOUDJCWm1rcjQ5Tmc4dk1zLVZWTTJudGZ1SDJRa0IwdGs2QkRiVjFIWkxXOGFKbWlaOXJPUjl6LWhkUjVMaU9QVGVHLUhiN3JWdHAxU2tGcDluWFYxZjN0cEFGTkJBVGh2U2Vaal9KT3lzYVNQc3R0LThUUFZWdEpSc0RySDZsQWI0ZTRlblRQRnJwbko5RW1rMXJqZHRkRXNJNkZETHR4VEE5R0RGekh4aFptVW0wWlFCZEFGWVBNTG5YelJQNkh6cGRHc0RQRmZ3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2Y5LW1qMXRCNlFoR0p5M0tvbTBycjZBeUMyV2dmWUxkZUJaMGV2TzNkbHdpdHBiLUdtNEJ5MTlXSzV5LU16bUdUXzJ3WGUzMGhQNlZBRWE3Z0dFTUFfY1NwMzhXanpuaTRCUjl0T1g3dGdsZm9BalRKX2RlWWd4dThURXFLQWZ2c1h1dV95cHhCR09SbDBfRGJvVkNIN2pkTTZiRFFKTQ?oc=5",
     "data": "2026-12-04"
   },
   {
-    "id": 21,
+    "id": 34,
     "titulo": "Reforma tributária: 72 mil empresas ainda falham no destaque da CBS/IBS - Monitor Mercantil",
     "resumo": "Reforma tributária: 72 mil empresas ainda falham no destaque da CBS/IBS Monitor Mercantil",
     "setor": "geral",
@@ -252,19 +408,7 @@
     "data": "2026-12-04"
   },
   {
-    "id": 22,
-    "titulo": "Receita Federal e Comitê Gestor do IBS regulamentam Programa Nacional de Conformidade Tributária para 2027 - Instituto dos Auditores Fiscais do Estado da Bahia",
-    "resumo": "Receita Federal e Comitê Gestor do IBS regulamentam Programa Nacional de Conformidade Tributária para 2027 Instituto dos Auditores Fiscais do Estado da Bahia",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDhDMWpFVl9xcUJvamdlTE1FZTgxcy1fcXgtbUxTUEd5SjdQVzZNZHBrWFhBX19qWDhKaV9NMUl6ZDMzNkpOWGpISUNRcmVHOVBlUkhzaVFPOF9jcUVic0tBYU9wdVo2TWFOcVVSd01pNUFoRzR1clg2Ykt2WnVhSHhDMDJkWHM5eXhmLUVzU3pCSThUOEN3eVIzS1dUZURmQ1AwT2E4S2U3ZVVHQUh5SEJ3RnVJS0IzeFN3bkxFYW5uczFRY3FlSTR1S2Q1WFJHM3hpU09EMA?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 23,
+    "id": 35,
     "titulo": "Empresas podem ficar livres de multas apesar de erros com IBS e CBS em 2027. Veja como - InvestNews",
     "resumo": "Empresas podem ficar livres de multas apesar de erros com IBS e CBS em 2027. Veja como InvestNews",
     "setor": "geral",
@@ -273,150 +417,6 @@
     "impacto": "baixo",
     "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tR1RSbk44MGxsRFVXdzdZTkpnZkV2RXRiSmtsUWtmVHlSMEwwbXhoeUFGdVNINlZWX1IwVG5CWkJGdnc5QlF6bXlMNmV0dExaMC11VEJfLVIwSXZSbHVSemwyTkcxdldVZjh5d0I0Qlo2ZEFUUk14ckpFWmF1UdIBgwFBVV95cUxPLVNoc2VaN1o0NzBqZmpSX0dXVVVhaUw5eTFvdWhSTnFBZjVlZ0RzT0lrT2VhMktYUFNteThUOFp3UEM4cVFTcTBWZFJqTTdtbGRaTlh6N3llbm1VUlRHbm9tM3gyUGtubUxxRnZHTWVrRG9nZTFIdUxFZTR0aGxwVmxYNA?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 24,
-    "titulo": "Reforma Tributária: definição da alíquota da CBS entra na pauta do Senado - CBIC - Câmara Brasileira da Indústria da Construção",
-    "resumo": "Reforma Tributária: definição da alíquota da CBS entra na pauta do Senado CBIC - Câmara Brasileira da Indústria da Construção",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "alto",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWJDdWllX01ibDJ6RFV6VG5TaE5YWEZhZ3lvWWYyWnNBSXVDbnp3MkdKM0F4dW5yd21SblVmT09wZHR5TkNrQ0pfWGJpZUdqOUV4NUtWUzhXLVVVUjRPanU2bjRZVVFMQXE0QWx2ZmhhYmZPaXdUV0xuU0I2bjd5RzFJWUt0NjBWd1U5enpoSUdDMk94R3RGVg?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 25,
-    "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS - Contadores.cnt.br",
-    "resumo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS Contadores.cnt.br",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQcXNvRkpvVm5CQzFZWkhzZkZTRmxObGZZUnk3dHNzWEJQNnVfeWtodFlfV1gtNy05OW1RSUl2bXE0LUNYWUdvclpYa3duOFRJVE0wSGM0UzNoMUdNdExzbjVvUHBSZzh5eVQ0N3AxS0czM1hrUDl5dUNxMk1OTTYyV1BYY0F1SXBDT212Y2pvNlQ4RFI0OVgtUVg5ZFVvaTVrWWJPNjZSSnBrMU5JeHR5MkhJcVdZMDRjbklBYnJyVURxZGtaLXdaWUNSWjBscXEwQWRZcGpOOUZHTG5ObmlxQTVjUzQ3LUpmejR0NlV2LVFDLUpkSzgwRV9TLXJQZGVmMEdybXhmWEpPcDdiWnJIM0pQTXZYNHVreTNlbU1PcmkzSUxQc3JXSWk3Yw?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 26,
-    "titulo": "Cooperativas têm novo prazo para optar pelo regime de IBS e CBS - Portal Contabeis",
-    "resumo": "Cooperativas têm novo prazo para optar pelo regime de IBS e CBS Portal Contabeis",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2I5U1V0Y1RuTy1CYmRaV25Mbjd2d20zS3h6YmZWdjc0LXFUNEptNWt3R1A3YlFpcXFQVWFZUkl2Z3VYbHBmS2M5aEh2bkVpM3FSeDZiWnd2eE1UblJvanM5eUpaVEFhZEF5WVNvUlBYeEozcWs4VUhLdmtncnR0WE9rQlVSdnRlSmZ5cl94VS1maGR2S25seF8xV01Jc19XMDBTcEpuX01iQ2R0?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 27,
-    "titulo": "CBS pode elevar em até 36% tributação do transporte rodoviário - Transporte Moderno",
-    "resumo": "CBS pode elevar em até 36% tributação do transporte rodoviário Transporte Moderno",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVU5qeEpZV2VSelJ6VHY2ZVIwVU5nYWsxc09NRUxhT0dfeFZnVWVvWGNDYVJvVUNqZnZWZWZIX0pLX01rNEVvRFgyOUlDVk8tQWdMdmt5MC1EbWZCU2VlVlNRM181TE83QVZobllQVTRIVUxjSUhxa2JsRDZ1bmZqV2k5QTRJcjZzLWlGc1I0YlJNbjFzc3o2LXlGTjBrRkNIbjdLX0FfSS1UUQ?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 28,
-    "titulo": "Fecomércio-SP defende revisão da alíquota da CBS - Monitor Mercantil",
-    "resumo": "Fecomércio-SP defende revisão da alíquota da CBS Monitor Mercantil",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": "SP",
-    "impacto": "alto",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXQ1dUxHUGs1ZFpWQXZQSWRNQW1uX1ZESFA0RV9nTTN0Ni00VVMzWldtSTk2Y0wxWjJ4UFYya1lDV0liLVVmbnlJbkFCUTlkdkNiZ2pwSzdmQ3E2QlJ1bjZYUndvc3d6WG40YXc3V2MwY1NVaE1kbHFlXzQ0dUNlY3JYTmlyLXR4?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 29,
-    "titulo": "Senado vota alíquota da CBS; transporte prevê alta de até 36% nos tributos - CNN Brasil",
-    "resumo": "Senado vota alíquota da CBS; transporte prevê alta de até 36% nos tributos CNN Brasil",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "alto",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLU1PdnVQc0E5UXFWYUtLcEFkeUJLZng5XzZEVWxyaHUzdVdiQTk1RlYtQ1g3T3ladElnQmlKRTIwS1NNZGsweG1LSlNWOXpCdThoZzlab2o4YUd4ejA3eDFFYi04cDBadmdjbGQxbnFvZk1lVm95LVdGUzh5eVZWdUJYX3BueDZZNTZyTTI2UVQxazJYUkZIMUtlZnh4ek8zN2hNckJXVlNJVW9tNWN2a3RCUlR0UUxEamIxT29UeTkxM0hhU1d0RWtuXzR4R0pSeEZIWFd1aDU0ZnM?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 30,
-    "titulo": "Unifertil conclui ampliação de unidade de armazenagem e mistura de fertilizantes em Rio Grande (RS) - AMR Business Intelligence",
-    "resumo": "Unifertil conclui ampliação de unidade de armazenagem e mistura de fertilizantes em Rio Grande (RS) AMR Business Intelligence",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "RS",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Rio Grande do Sul",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXBOM3JyZnoyRmpXY3pibXpLMko0QnM2MGNFRFljcWZkZ3lwTHBBdkJpaXhxRFZMNEJrUms3bHJmTFp2bzR0dmFwRXpoaEc5Mlc3Ym9uZkpPWl9fU0dabWtPSnl2RDZvZVMweDF3ak1BMlg3LVlyZW5PMFVtb0J3ckp4VVNBWGZ0UGZ2bDBFSzNMT09lZ3AzOGloRHVmR0dNSWdpN2JaaTNVNlB2RXZ2bEp6VXZ5R0VQLVpFNWRzN2trUWhSc1E?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 31,
-    "titulo": "Cigarros apreendidos podem ganhar nova destinação e virar fertilizantes; modelo pode chegar à fronteira paranaense - Gazeta do Paraná",
-    "resumo": "Cigarros apreendidos podem ganhar nova destinação e virar fertilizantes; modelo pode chegar à fronteira paranaense Gazeta do Paraná",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "PR",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Parana",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmc5eGwwN3EyaXlmbHdJVkhIYXlicjZvN2ctVlZDOUR2NGN2bW56aTlMbV9MelpuWEJLVFpFMnppWkZLS1Rud0lLQnQwRWw0RHBVV1daLXRFclBMSDYzVzBvWTY0ZTRxay1NTUZreTktY0lmeVFjaHhYOHgtLUtoN3J2Q2JZUk9KRXo2WFRpN3QxWVNGQVQtajBtcWNVRUUtU190c21QYmxhVXE0ZERnUEtJN3l4dmhobXNXYnIzMS1QakFGSklhZTh3?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 32,
-    "titulo": "Carreta é roubada com 47 toneladas de fertilizantes - G1",
-    "resumo": "Carreta é roubada com 47 toneladas de fertilizantes G1",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "GO",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Goias",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQk5hTGlFWW9YclJnam9KZXF6MEFuMGR6R0tERFZVM0I2bUlnN2JOZU9FOWZZbzlfQ0c1bDZtUEVUMC1VYmQ0N0E2cy1kN1dNWnJxcHp4VklvU3RTb0JXaEdTTV9Fa2R0VXk0eVhlU0VmRlAyM21feGJON3BpaDZjNjZCMFV5QmdxNThsU0xobHVBb0ttZFhyNDVKNGg0NV9wMUtzX0xVZkpVajUxZ3ZYRkVKbGpLTnNUWWlqTNIBywFBVV95cUxNdktjaHB2VTk1Q0R4Z3hLaHQtYktWZVhCNEhENlBhLUp0R0JkY3MxTGxiQjRfOGFsZGl0RjJMRlktQUtZcVhNSE9CUE9tV2NzZXhtaTVPcjBpMTBYNXp2c0RqYlNqVDdldTNETmJmcGlYbk9xTzAzaFVnUVFGY0FzVlFiQ2haSXJuTTg5OXJ6UHpFM1VLaDl6MHdYU0pXWHdrV2ZwVmtEV1hXRG1qbTYwRjBrMFAxa3g3RDZuZkZJZm9LZnZPR3ZOR0lTTQ?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 33,
-    "titulo": "Milho safrinha tem defensivos mais baratos, mas fertilizantes sobem 16,5% ante referência de cinco anos - Estação Livre MT",
-    "resumo": "Milho safrinha tem defensivos mais baratos, mas fertilizantes sobem 16,5% ante referência de cinco anos Estação Livre MT",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "MS",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Mato Grosso do Sul",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVGg5UVcyUGVZVEI3Qkc4WmM5ajNrREZZdTBsSmhaNjRDQl9JYTJ3d0FHUFRvckJqTlFic25Bb0VTaVp0dVJFXzBqd2VsV2QzS20xV05YcmF3SXpvNmV2WmZ0dkRqNW9feUZuTGZyZEI3VEFLTWhYWERwWk14cG9IY0ZDWTF1SnNac2ZGQW9iSm5PRnV2aGtXc3c0bFlwc0R0WEg3YnJ0bmltWlBWZFBUTWQ2bFRQdjFIOGloZ1ZReU9WeURVNkk0a19oYw?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 34,
-    "titulo": "Bactérias podem reduzir dependência de fertilizantes importados - folha de mato grosso",
-    "resumo": "Bactérias podem reduzir dependência de fertilizantes importados folha de mato grosso",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "MT",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Mato Grosso",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUctdGpBZnYyODVnLWR6ZExzR1dHdlFKd28wSkMzZzFuV245Qll5U2FHSi1NSU8zdmh0NkJDQ2hrZnFaRmxsZDQ0YkY1S0JzaEdFTHhjTmZ1QzgtSjhpSmdVTi1LeEZacmpFOUZBNUtLSGxxZkhVdUFVc21zOEYzbWdxRzdYZXhUV2Q3RzZlTHByWGVGZUFvZVNxa2FvUXFMRXFCMjRKS0x2SUVaT3c?oc=5",
-    "data": "2026-12-04"
-  },
-  {
-    "id": 35,
-    "titulo": "TCU libera leilão de terminal de fertilizantes no Porto de Itaqui, no Maranhão - Times Brasil | CNBC",
-    "resumo": "TCU libera leilão de terminal de fertilizantes no Porto de Itaqui, no Maranhão Times Brasil | CNBC",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "MA",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Maranhao",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdFpJMV9XZHlrVU9KSEZYcDBSRXhOYmhlZDZhZkdlZzRIemVsUDE3ck5XWWJvZ19hLXc5b1kySkFHY0FFdVhHMkNOOXltOXZTQV9ja29XYWFVVXE4MmZ6bndhbHBrQXE3Szh0b05LVXdEOC1iMUlhNDB1X3UweFdSZ3BtUl9SdFU3a1RHMFlzOUxJa3pwd3ZPalB3b3hLQ0EtRmYzWTZjSk1MUXRJOXRoSGdR?oc=5",
     "data": "2026-12-04"
   }
 ]
