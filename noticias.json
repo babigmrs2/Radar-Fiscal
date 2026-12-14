@@ -1,6 +1,54 @@
 [
   {
     "id": 1,
+    "titulo": "O infinito fato gerador do IBS - Foco Cidade",
+    "resumo": "O infinito fato gerador do IBS Foco Cidade",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsTjJPSlo0VWpPUm9Tc19OVS1ZeElORTcyV21YOVJiZk5hRzg5aHVJVFczS2taQ1JKR0F4R0ZTbGpIX0ZXNHEwQnQ2c3F2b0xfV0dnczNtbkRGX0VVNDJqZTRibVZOMEZZS2JITWh3X2lBUHFHd1JmUGpn?oc=5",
+    "data": "2026-12-14"
+  },
+  {
+    "id": 2,
+    "titulo": "Sankhya integra ERP à apuração assistida da CBS visando 2027 - Brasil Inovador",
+    "resumo": "Sankhya integra ERP à apuração assistida da CBS visando 2027 Brasil Inovador",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbHNueWJPQ1EzQ0lBUmFUbXhaX2JGTkdMbGpLdmkyc0hpVlhjanc0S0NJOEFONlhpZ2txQU9JdWRwQTIzenhtX2ZhQzYtU2t5S0Y4MmRmVnFCeWJ5RVl0Vl8xaVMzTWV3NVZDUTJCOUZXQmJINTMyQjZJbUh2Wld1WGxDeXl1MkFjZ1Nod2hmVnlyLXV5NkE?oc=5",
+    "data": "2026-12-13"
+  },
+  {
+    "id": 3,
+    "titulo": "PJUS avalia precatórios contra aperto de caixa na transição da CBS em 2027 - Brasil Inovador",
+    "resumo": "PJUS avalia precatórios contra aperto de caixa na transição da CBS em 2027 Brasil Inovador",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHEyMUExeFZrNkJFdlgyMzBIdnVTM1BvZi1yaXVvZnRSTW5iQVN1NDlCYVY3bHlHcV9LRVlrWjZaS19KbnZqNHZwc3V0amJ1N2xRdTFJZU1RZTVFRkVxTTQ3Z1JueGJsc1JDUE01N3NtQUp2Z3VSNVFnTmVLakZBbE14eGZYMHZYcXcxR0x1Zi1PR29iS1htdXhLRjdWWEZLOVFsLTN0Q24?oc=5",
+    "data": "2026-12-13"
+  },
+  {
+    "id": 4,
+    "titulo": "Senado preserva compensação de créditos de PIS e Cofins com a CBS na PEC do ajuste fiscal, mas FPA vê risco a exportadoras - WebTV Paracatu",
+    "resumo": "Senado preserva compensação de créditos de PIS e Cofins com a CBS na PEC do ajuste fiscal, mas FPA vê risco a exportadoras WebTV Paracatu",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWU5lc19salBJVWpWdFN6V1U3Z3lKLV9fY1h6QS1fVmo2NWZtMkY2S0JjMm13NTFKTFFxU2NFeV9vUDNpeEdTVXNKb1pTT3JZNmdrVXQtSUxKZDl4M0RrUnBTY3psM3B3WWt6b3BCZUk1TGdySFZ5VFRvTlpPcHE4UDBrQU42WFduMmRlQ082Y1BlZnUwNHRyZlB3eUVDdHFkMGphbmRuU0I3Nk56ZW9TdW1RZzF5RW9jcGJqeGpfZ3ZNQi0tcEZqY0l2ZjB3LTlwaXZLWG1iem1WOWZNSGVSSDZ0dzRoYlNMY24yekZhVWpBUUdyTEE?oc=5",
+    "data": "2026-12-13"
+  },
+  {
+    "id": 5,
     "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
     "resumo": "Estudos apontam avanços e desafios na preparação para a Reforma Tributária , com contratos, créditos e sistemas entre as prioridades. Leia mais em https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
     "setor": "geral",
@@ -12,7 +60,7 @@
     "data": "2026-12-12"
   },
   {
-    "id": 2,
+    "id": 6,
     "titulo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena - Migalhas",
     "resumo": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena Migalhas",
     "setor": "geral",
@@ -24,7 +72,7 @@
     "data": "2026-12-12"
   },
   {
-    "id": 3,
+    "id": 7,
     "titulo": "Competência judicial da reforma tributária segue indefinida - Consultor Jurídico",
     "resumo": "Competência judicial da reforma tributária segue indefinida Consultor Jurídico",
     "setor": "geral",
@@ -36,43 +84,19 @@
     "data": "2026-12-12"
   },
   {
-    "id": 4,
-    "titulo": "CBS menor, dívida renegociável e LCA tributada: a semana que mexeu no bolso do produtor - Tribuna Popular",
-    "resumo": "CBS menor, dívida renegociável e LCA tributada: a semana que mexeu no bolso do produtor Tribuna Popular",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
+    "id": 8,
+    "titulo": "Polícia encontra barracão e recupera quase 200 sacos de fertilizantes furtados em Itatinga - G1",
+    "resumo": "Polícia encontra barracão e recupera quase 200 sacos de fertilizantes furtados em Itatinga G1",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "SP",
     "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRGxCOWlBbmxnMGhwT0w4MEpvT3hWUXJtSHJ2Z3gzYWd1bU5hcEY3a1dzanVvdmNNSEpnT2ZHX0w5dzlQbm5xaDY5NDMxWjNsTmVZUjFRRkpaVlE5aENkSjU4TExsc0xESWU1VGtzOWItNEtPZDFfNHlxZUxXS0Jkblc1NWhuZjJNN1NlMnNFbDFROHhhMy02cjdGcEJiUmJJR2k4RmxEMVZzdkUtU0dhUHFGaDZ4eUE?oc=5",
+    "fonte": "Google Noticias - Sao Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQks2SkQzOVJhN2FiS1FQOGdKRkVaekpTaEtyX3BiLTViTXpOTzNmNno5ZUdmWTVXVlpRajYtLWRpZTVaUkh3VkV1X0szTm5CMjNUeTZuTWgxekRqc3VwY3poWS1YR3BabmplNzg2SllHQmY3bXpFYlNDSzgtenpMQ1BXa01QeWs2ckNLNEJab2xCX09nZU8tWGtEMEhKYjVZZGZmbFBpNXc2akZJM3NUTzVOSFFtOHhYczBnbFhkdlVQdjVieTkwdnpEQy11V29TNWZ5MTVic0xGTERhZzVJcmR5ZlRwZ09Q0gH3AUFVX3lxTFBQS2pGZFdQbnJsVDRaNTd5VTRkSmNqbnBCVmk5SjZULTNtc3JPUmlsVXR3YjNRQ2FSdlhscUV1T3RrWmxKMXliXzlrbHZLQktwOGVBT1NhaUgwU2NPMkNBblp3VTFacUgwZy1tZ19SVWlqbTVOX2tOUFBKX2tZSy04QlJBVWxGQWVfb0xWZVRuU1BLVmZicnJVWVl1NjBBRTVraEZ5UHdBUmFCM19MclV4Rnp5QlJMb3RKVk1yYXR0TGt0MHM4Yi1BSXFIckZVMEU1WHh4RFAyVjg5dnhFaURpVmdqSS1fc0RxOUZGTmI2WWl2cXB2ZFU?oc=5",
     "data": "2026-12-12"
   },
   {
-    "id": 5,
-    "titulo": "Serur analisa alíquota de 10,5% da CBS e alerta para teto de 26,5% até 2030 - Brasil Inovador",
-    "resumo": "Serur analisa alíquota de 10,5% da CBS e alerta para teto de 26,5% até 2030 Brasil Inovador",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "alto",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1FoTUQ5QW1rMTBkWkNhNjFEbWtrQ2czTmxWZENvNnQ0VXo3V2tjMkdiMHVRTkp5aGNuQ0FBM0Qzd0YxMUM5MmF6cENlRlNMOFhsT0c5U0U4endKaEVtU3E2ZU9UVi1NR3htLWJlZ0V5RE1qU3B0TFRDbTZaR3NMRkdnVEVHT0ZMb1VGZnE1eTVhel9CZmpoTlNiRGxfTkRyZlY1cQ?oc=5",
-    "data": "2026-12-12"
-  },
-  {
-    "id": 6,
-    "titulo": "Papel higiênico passará a ter tributação da CBS a partir de 2027 - Portal VV8",
-    "resumo": "Papel higiênico passará a ter tributação da CBS a partir de 2027 Portal VV8",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3pWTkNRS0JvdEZfeEpZS0h5bXRTdmZpeEJhMUJySzNBdUVhQjhTajNSbHgzbXRhNWFtaGpaNm9rOGdiZjM0MXZQNl9DNmR2eEJNc1pBY3dTczl0MkU1R2ZBYzBzdXVqYzllaklQT0cxYVhJcjQyVUxJUV8zNE51SFlQM01KZGszZkJad2VVc1hDb2FMc0NwcVlOSk9fb19sSmtKU25R?oc=5",
-    "data": "2026-12-12"
-  },
-  {
-    "id": 7,
+    "id": 9,
     "titulo": "MS reduz importação de fertilizantes em 25% e supera queda nacional - O Estado Online",
     "resumo": "MS reduz importação de fertilizantes em 25% e supera queda nacional O Estado Online",
     "setor": "fertilizantes",
@@ -84,7 +108,7 @@
     "data": "2026-12-12"
   },
   {
-    "id": 8,
+    "id": 10,
     "titulo": "Entrega de fertilizantes cai 19,3% na janela de compra da soja - Canal Rural",
     "resumo": "Entrega de fertilizantes cai 19,3% na janela de compra da soja Canal Rural",
     "setor": "fertilizantes",
@@ -96,7 +120,43 @@
     "data": "2026-12-12"
   },
   {
-    "id": 9,
+    "id": 11,
+    "titulo": "CBS menor, dívida renegociável e LCA tributada: a semana que mexeu no bolso do produtor - Tribuna Popular",
+    "resumo": "CBS menor, dívida renegociável e LCA tributada: a semana que mexeu no bolso do produtor Tribuna Popular",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRGxCOWlBbmxnMGhwT0w4MEpvT3hWUXJtSHJ2Z3gzYWd1bU5hcEY3a1dzanVvdmNNSEpnT2ZHX0w5dzlQbm5xaDY5NDMxWjNsTmVZUjFRRkpaVlE5aENkSjU4TExsc0xESWU1VGtzOWItNEtPZDFfNHlxZUxXS0Jkblc1NWhuZjJNN1NlMnNFbDFROHhhMy02cjdGcEJiUmJJR2k4RmxEMVZzdkUtU0dhUHFGaDZ4eUE?oc=5",
+    "data": "2026-12-12"
+  },
+  {
+    "id": 12,
+    "titulo": "Serur analisa alíquota de 10,5% da CBS e alerta para teto de 26,5% até 2030 - Brasil Inovador",
+    "resumo": "Serur analisa alíquota de 10,5% da CBS e alerta para teto de 26,5% até 2030 Brasil Inovador",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "alto",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1FoTUQ5QW1rMTBkWkNhNjFEbWtrQ2czTmxWZENvNnQ0VXo3V2tjMkdiMHVRTkp5aGNuQ0FBM0Qzd0YxMUM5MmF6cENlRlNMOFhsT0c5U0U4endKaEVtU3E2ZU9UVi1NR3htLWJlZ0V5RE1qU3B0TFRDbTZaR3NMRkdnVEVHT0ZMb1VGZnE1eTVhel9CZmpoTlNiRGxfTkRyZlY1cQ?oc=5",
+    "data": "2026-12-12"
+  },
+  {
+    "id": 13,
+    "titulo": "Papel higiênico passará a ter tributação da CBS a partir de 2027 - Portal VV8",
+    "resumo": "Papel higiênico passará a ter tributação da CBS a partir de 2027 Portal VV8",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3pWTkNRS0JvdEZfeEpZS0h5bXRTdmZpeEJhMUJySzNBdUVhQjhTajNSbHgzbXRhNWFtaGpaNm9rOGdiZjM0MXZQNl9DNmR2eEJNc1pBY3dTczl0MkU1R2ZBYzBzdXVqYzllaklQT0cxYVhJcjQyVUxJUV8zNE51SFlQM01KZGszZkJad2VVc1hDb2FMc0NwcVlOSk9fb19sSmtKU25R?oc=5",
+    "data": "2026-12-12"
+  },
+  {
+    "id": 14,
     "titulo": "Pesquisa da CNI: 77% das indústrias querem adiar início do novo imposto da reforma tributária - A Crítica de Campo Grande",
     "resumo": "Pesquisa da CNI: 77% das indústrias querem adiar início do novo imposto da reforma tributária A Crítica de Campo Grande",
     "setor": "geral",
@@ -108,7 +168,7 @@
     "data": "2026-12-12"
   },
   {
-    "id": 10,
+    "id": 15,
     "titulo": "Liberadas novas APIs para Apuração de CBS",
     "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas.",
     "setor": "geral",
@@ -120,7 +180,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 11,
+    "id": 16,
     "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
     "resumo": "Ambiente de Produção Restrita - Piloto permanece disponível para testes de contribuintes em todo o País.",
     "setor": "geral",
@@ -132,7 +192,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 12,
+    "id": 17,
     "titulo": "Dirbi 2027 terá 38 novos itens a partir de janeiro",
     "resumo": "Dirbi 2027 terá 38 novos itens obrigatórios, incluindo incentivos regionais, benefícios à inovação e regimes especiais adaptados à CBS . Leia mais em https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
     "setor": "geral",
@@ -144,7 +204,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 13,
+    "id": 18,
     "titulo": "CBS em 2027: CNS pede ao STF respeito à noventena",
     "resumo": "CNS pede prazo de 90 dias após a publicação da norma que fixa a alíquota da CBS . Entenda a discussão constitucional e o que depende de decisão do STF. Leia mais em https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
     "setor": "geral",
@@ -156,7 +216,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 14,
+    "id": 19,
     "titulo": "CBS em 2028: TCU homologa metodologia da alíquota",
     "resumo": "TCU homologa metodologia da CBS para 2028 e do redutor de compras públicas. Cálculo será realizado em 2027; percentual será fixado pelo Senado. Leia mais em https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/",
     "setor": "geral",
@@ -168,7 +228,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 15,
+    "id": 20,
     "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção — Receita Federal - GOV.BR",
     "resumo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção — Receita Federal GOV.BR",
     "setor": "geral",
@@ -180,7 +240,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 16,
+    "id": 21,
     "titulo": "Estudo aponta que a alíquota da CBS pode ser de 9,53% sem perda de arrecadação - Sistema FENACON",
     "resumo": "Estudo aponta que a alíquota da CBS pode ser de 9,53% sem perda de arrecadação Sistema FENACON",
     "setor": "geral",
@@ -192,7 +252,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 17,
+    "id": 22,
     "titulo": "CNS pede ao Supremo adiamento e noventena para a CBS em 2027 - JOTA Info",
     "resumo": "CNS pede ao Supremo adiamento e noventena para a CBS em 2027 JOTA Info",
     "setor": "geral",
@@ -204,7 +264,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 18,
+    "id": 23,
     "titulo": "Liberadas novas APIs para Apuração de CBS — Receita Federal - Governo Federal",
     "resumo": "Liberadas novas APIs para Apuração de CBS — Receita Federal Governo Federal",
     "setor": "geral",
@@ -216,7 +276,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 19,
+    "id": 24,
     "titulo": "Senado define alíquota da CBS — Senado Notícias - Senado Federal",
     "resumo": "Senado define alíquota da CBS — Senado Notícias Senado Federal",
     "setor": "geral",
@@ -228,7 +288,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 20,
+    "id": 25,
     "titulo": "Senado fixa CBS em 10,5% e redutor de 39,7% para compras públicas - Poder360",
     "resumo": "Senado fixa CBS em 10,5% e redutor de 39,7% para compras públicas Poder360",
     "setor": "geral",
@@ -240,7 +300,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 21,
+    "id": 26,
     "titulo": "Advogado vê alívio na CBS de 10,5%, mas alerta para teto de 26,5% - Migalhas",
     "resumo": "Advogado vê alívio na CBS de 10,5%, mas alerta para teto de 26,5% Migalhas",
     "setor": "geral",
@@ -252,7 +312,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 22,
+    "id": 27,
     "titulo": "Imposto Seletivo: especialistas temem avanço do mercado ilegal - O GLOBO",
     "resumo": "Imposto Seletivo: especialistas temem avanço do mercado ilegal O GLOBO",
     "setor": "geral",
@@ -264,7 +324,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 23,
+    "id": 28,
     "titulo": "Fisco e Comitê do IBS atualizam regras da nota fiscal de serviços - Poder360",
     "resumo": "Fisco e Comitê do IBS atualizam regras da nota fiscal de serviços Poder360",
     "setor": "geral",
@@ -276,7 +336,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 24,
+    "id": 29,
     "titulo": "Limite para compensação cruzada da CBS é medida questionável - Consultor Jurídico",
     "resumo": "Limite para compensação cruzada da CBS é medida questionável Consultor Jurídico",
     "setor": "geral",
@@ -288,7 +348,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 25,
+    "id": 30,
     "titulo": "Nova CBS: o contribuinte perde três vezes - Consultor Jurídico",
     "resumo": "Nova CBS: o contribuinte perde três vezes Consultor Jurídico",
     "setor": "geral",
@@ -300,7 +360,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 26,
+    "id": 31,
     "titulo": "Regra do imposto Seletivo vai ter de mirar expansão de mercado ilegal, dizem analistas - Valor Econômico",
     "resumo": "Regra do imposto Seletivo vai ter de mirar expansão de mercado ilegal, dizem analistas Valor Econômico",
     "setor": "geral",
@@ -312,7 +372,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 27,
+    "id": 32,
     "titulo": "CBS à alíquota de 10,5%: ganhos e perdas - Valor Econômico",
     "resumo": "CBS à alíquota de 10,5%: ganhos e perdas Valor Econômico",
     "setor": "geral",
@@ -324,7 +384,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 28,
+    "id": 33,
     "titulo": "CBS em 2028: TCU homologa metodologia da alíquota - Portal Contabeis",
     "resumo": "CBS em 2028: TCU homologa metodologia da alíquota Portal Contabeis",
     "setor": "geral",
@@ -336,7 +396,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 29,
+    "id": 34,
     "titulo": "Definição do valor de mercado de imóveis para fins de IBS e CBS - HONDATAR Advogados",
     "resumo": "Definição do valor de mercado de imóveis para fins de IBS e CBS HONDATAR Advogados",
     "setor": "geral",
@@ -348,7 +408,7 @@
     "data": "2026-12-11"
   },
   {
-    "id": 30,
+    "id": 35,
     "titulo": "CBS em 2027: CNS pede ao STF respeito à noventena - Portal Contabeis",
     "resumo": "CBS em 2027: CNS pede ao STF respeito à noventena Portal Contabeis",
     "setor": "geral",
@@ -357,66 +417,6 @@
     "impacto": "baixo",
     "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGN3RWM5UnVEaDh2NmxxT042Z1FGcldyX011bGZVZWdRMXFCUGt0dkthalZFVzhNaG5qUFFOQlNvNDJIbHlmcTRjbjVmdnZ0bXRibm1USm5EQndPMWE3VFRDblZlSjVyQ0RHbFZBNy1QRzBUbFRnMDFoTnJxNGJ2c19ONXdNdTZ3THZocDBLRnR6ZG5zNC1NNA?oc=5",
-    "data": "2026-12-11"
-  },
-  {
-    "id": 31,
-    "titulo": "CBS em 10,5%: Agora o problema é a sua tabela de frete - Mundo Logística",
-    "resumo": "CBS em 10,5%: Agora o problema é a sua tabela de frete Mundo Logística",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05bERFSnJOY3RoNjRMaVJ5WU5kMHNDdmhQdHFlRVlLblM2WGdGZ2sxcFhVemc0em1CSVR0d1lnSzJSeXp1QXBsUV8ycXY0N3Zyc3dtT3ZuNFAwRXJrSjAwQmdlcHllSi1ZeVdNVHd1blo?oc=5",
-    "data": "2026-12-11"
-  },
-  {
-    "id": 32,
-    "titulo": "Com gás argentino, projeto de R$ 12 bilhões para produção de fertilizantes no RS busca investidores - AgFeed",
-    "resumo": "Com gás argentino, projeto de R$ 12 bilhões para produção de fertilizantes no RS busca investidores AgFeed",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "RS",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Rio Grande do Sul",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakNoUjZWbE9UcjJ2R002UFJSMUtYM2t5RUhtZ2pyejlXMXZUN0tMZXgzQjB0ajAzaTZRU2xxOElyQmEyY2FOekZrV1Nhc0pTYm1hMkViQnItRVJ3TUtwLUdGSWYzQU1VX1dnLURqeUhyZVBZQ1BMT3dvX1BDMEd2X2ttSjlsTENJQWVwbTkyaVI4MGt4UHcxODJhOHd6UGZ1RnUxWEVFeENfOWZGZlpaWWdGR2ozd1EtTnNjN3BXcXMxSTZscWVOYg?oc=5",
-    "data": "2026-12-11"
-  },
-  {
-    "id": 33,
-    "titulo": "Gas Bridge prevê fábrica de fertilizantes de R$ 12 bilhões no RS - CNN Brasil",
-    "resumo": "Gas Bridge prevê fábrica de fertilizantes de R$ 12 bilhões no RS CNN Brasil",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "RS",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Rio Grande do Sul",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUV9tdVVnRXBZYTBsQVN6U25XamhhNWJqdWprSC1DN1Fsa1RGLXZSUi05X1dQa2c3MXNCLTl4d2VEZHMzbHl1T1kza2VYLTdZVFNSNjloUFIzRnZSc2lVMy11bVo5QW5Rb2RxMjk5X2RFQTAyNnhrdU1PSHVkaXRESVBHVDB6VTFTTW5Pdks5bzNDMk02MzI4UWRfNHVvcTA?oc=5",
-    "data": "2026-12-11"
-  },
-  {
-    "id": 34,
-    "titulo": "ENTRE ACOMODAÇÕES POLÍTICAS, NAVIOS E FERTILIZANTES: O QUE SANTA CATARINA GANHA? - rdmonline.com.br",
-    "resumo": "ENTRE ACOMODAÇÕES POLÍTICAS, NAVIOS E FERTILIZANTES: O QUE SANTA CATARINA GANHA? rdmonline.com.br",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "SC",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Santa Catarina",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbU02R0xiNWVCZGVscGxCNDd3Y1hTbkdQenlTUUx1dVBxQmwwNk52Y1FXM2JTeGV2UGc0Q0prd0JJekxXeHUycEVSWGlxYm5KalFzaWZIanRHcjZIcW1hRVhnWVpBMWRYN0Fmcm5kcnR0dlE1YlhWQXBic3QwYUY1SGlFMGZKRU5RSjI4NzNPWHJoWkZNWm83a0pDM3hSN2xkNkJRR2dn?oc=5",
-    "data": "2026-12-11"
-  },
-  {
-    "id": 35,
-    "titulo": "Governo de SC oferece porto para empresa de fertilizantes internacional - DatamarNews",
-    "resumo": "Governo de SC oferece porto para empresa de fertilizantes internacional DatamarNews",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "SC",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Santa Catarina",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUW4tM3RKT0RVZnBCLUMtTkxwdHlxSkR0d2pncW9sczBkNU5Rc2o0NjFyd2VCcW8xUEcxbzFtakdGMkxZaWNILW84U2VfRWd2cDNMbXlwbkJud0d2bnZQRVRYcUYxRXMyMDhpUDVOOUtTN1ozNHhfYVVpYXRXbjUyTVViRzZobEIzeWhOQXduUXZVVk1KYlRiQV9jQndnYU1tN0F1RUFQR1JDRDJ5?oc=5",
     "data": "2026-12-11"
   }
 ]
