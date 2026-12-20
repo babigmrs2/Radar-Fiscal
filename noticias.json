@@ -1,6 +1,42 @@
 [
   {
     "id": 1,
+    "titulo": "IBS e CBS por fora: como recalcular preço e margem",
+    "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Portal Contabeis",
+    "link": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
+    "data": "2026-12-20"
+  },
+  {
+    "id": 2,
+    "titulo": "Catálogo terá dados atualizados e poderá incluir fertilizantes biológicos - folha de mato grosso",
+    "resumo": "Catálogo terá dados atualizados e poderá incluir fertilizantes biológicos folha de mato grosso",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "MT",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Mato Grosso",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGEzWVVoVmY4SHlzYkFOc0lsTWVPLTBWUWFUSFlpYmZVUHY1R3I5YkJSbE5nY2YxNVJCdFozREZpd001UXNaejNQQVRGbkhUVkpxTDdmRlVHVnhHYnlIRy1EcXA2aHRTRHlVMXVDUmFpanIxLVB1eHgzeXd2bkg0SEFoRWhSZ0xuRS1JbUt1TTUzMnREQVJRb1l2aW9LTFgzNDZRZXlDQm1XcmpYajlwMW5sX240bl92alVj?oc=5",
+    "data": "2026-12-20"
+  },
+  {
+    "id": 3,
+    "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
+    "resumo": "O Conselho Federal de Contabilidade (CFC) e a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Ref",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "CFC",
+    "link": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 4,
     "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
     "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operaç",
     "setor": "geral",
@@ -12,7 +48,7 @@
     "data": "2026-12-19"
   },
   {
-    "id": 2,
+    "id": 5,
     "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
     "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
     "setor": "geral",
@@ -24,115 +60,19 @@
     "data": "2026-12-19"
   },
   {
-    "id": 3,
+    "id": 6,
     "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027 - JOTA Info",
     "resumo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027 JOTA Info",
     "setor": "geral",
     "esfera": "reforma",
-    "uf": null,
+    "uf": "SP",
     "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "fonte": "Google Noticias - Sao Paulo",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORWdqX3RNQ2owZkNwVGNqUFk0c2pNcTA4cDFVVmZmYlFVMmowYVcwNmM1YlZiZHdZR2NaMjBtWTNZQl9jM2RPY3RhbG5OSHF1TzhsaGtQR0RSa2RmYzl1bGZNVFZZaGdNaFZPMzhtdlJ4UmI3ZC04ME00dmZTRkczMTA0ZVFsTmhER2ttc1kxZ0NmWjFQeHFwVGFKeGFTbk9yQndOMUlhMEl1Ui1KQTRTYVA4cDg2U091cnZYUXpQNnlFLWtyYkFQQ0JHYmoycjdLRlpYLVM3Um9IRUE?oc=5",
     "data": "2026-12-19"
   },
   {
-    "id": 4,
-    "titulo": "Publicada lei que regulamenta critérios de distribuição do IBS previstos na Reforma Tributária - Goias.GOV",
-    "resumo": "Publicada lei que regulamenta critérios de distribuição do IBS previstos na Reforma Tributária Goias.GOV",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": "GO",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEluN3dpbG1XSGViZkZkaHJOS19DdTgzQ1h1dVRhazduVzZiREtkVmJ6ZVJ0bmtuLUpjeHkxak83eGJzTE0ydkw1X0Voalk2YzZWNVlKdE9CdEM2enpkWlNoWkNHaHA4bWUzY1JwOUk2Nk1qV0ZfUG9uZ2U0OHJmamlHZ1RobEc1ZS1wTkVERVl4V0hyVG9lX2g5eTd6SmRuejdxMThHRVdiTzRnTGpvTGVyUmQ0S0lrT3R0TS01a1FzaWs?oc=5",
-    "data": "2026-12-19"
-  },
-  {
-    "id": 5,
-    "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes - Portal Contábeis",
-    "resumo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes Portal Contábeis",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGlYbmk4Sll1VVpiRHFsTWVpRXVtSnotUVpzMV9XWXgzRjZSaWFBOHVvTmxNSk8xcHpacno4bGJOOUNfTkZlam5pS0JfTzF2bFIzc0l6b1BPaFlMX0tBaWdOMEdnRXFpd3FMdXVPZU44alg4T3poZks2c3BCTHk5OEhjMU5HbzhtVTEyMEtLQVEyT3VMcXdPaHJkM2YwZ0dJY1NCU1VSMUhaY09NTEE?oc=5",
-    "data": "2026-12-19"
-  },
-  {
-    "id": 6,
-    "titulo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027 - stf noticias",
-    "resumo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027 stf noticias",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXR0pTMzZPMDZmVEpYWnBGUklneTFZS2RXYktuZ3RIRkNFbmNJQkxnZW5vNTB0ODRBSFE4LWx6ZTg4SFhtSWVhckUxdE9rMDR6ZnE3bDVZcldzTFVIcGc?oc=5",
-    "data": "2026-12-19"
-  },
-  {
     "id": 7,
-    "titulo": "Notícias | Notícias: cbs-de-10-5-o-que-muda-para-empresas-e-consumidores-em-2027 - Jornal Bom Dia",
-    "resumo": "Notícias | Notícias: cbs-de-10-5-o-que-muda-para-empresas-e-consumidores-em-2027 Jornal Bom Dia",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYV9wcHNBLUg2ejNXeHpOLXQtNVB0TXpWaEktOXN4dkJ3TEJCOEhmUzVIODdJQUFOY2xqZ28tZEVCSHpJcU5UM0pYVHM0bWJiMXZ4SUhMeXpDR3luUTZCMzk0SHIyazl0UVREY1RqU3ZXZVc2WFQ4Q05rUnNLTU1GRDRHS1dNYzRLaTNySzBzZTk5ZVVoTHpYTmV3Q2hkSTJkM2FUd0Q1b2I?oc=5",
-    "data": "2026-12-19"
-  },
-  {
-    "id": 8,
-    "titulo": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027 - A Crítica de Campo Grande",
-    "resumo": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027 A Crítica de Campo Grande",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRm8wS09FSGNGTHNRUGJNcjBpWU55WG96cE5wQjE1elFXMGxVRWpVaHpYU2VfOUJVZUQ0QWpQOTFza0Z2NlRUZHdoQVpUVXcyWU5ZRkNfR3dtTVdoQUtJQVcxdVctVUNtSXdQYlNsekpHRE9WMkppWGQ4OUd6VTlVZmpTb3A5NGF5UHRv?oc=5",
-    "data": "2026-12-19"
-  },
-  {
-    "id": 9,
-    "titulo": "STF mantém início da reforma tributária em janeiro de 2027 - Brasil de Fato",
-    "resumo": "STF mantém início da reforma tributária em janeiro de 2027 Brasil de Fato",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEQ0UEhRSnlaLXdzalFCNFFFT293V1JTLXhTY19WSEdTTVdIbEg4VkE4VTlWTjRRdFFTUU04RGRzYml0bDFCenNYVEJXSVVoM1dxUUp3MGZSVTNEYTZHY0tTTDFRWEdudVBseFFIRlNRMVFXSFFLcVprTDZncnlVQ1VnNnpadktaN2J0NXBadnhPRDhDNUhhTl9Fa2xCaEZVaG9RVQ?oc=5",
-    "data": "2026-12-19"
-  },
-  {
-    "id": 10,
-    "titulo": "Receita Federal alerta que CBS e IBS não incidem sobre operações via Pix - Sobral em Revista",
-    "resumo": "Receita Federal alerta que CBS e IBS não incidem sobre operações via Pix Sobral em Revista",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzFTQnRFdFdmcEExVFdTdWFuTDlicnhGRVhTODAxb1Vha3RzbzlON1Mwb2dnSEpmVGZhTU9ONkdvSlJKX3FQSDJOSXRNVlNzWXBpb3o2eDZONUE5RWQ5UUtrS3ZKNS1Bak5abERrQWlxUkNUSWRKVXVvS05md0VvN0lFcWNlZ1hJNzE1cDVRZUo5aWZ1cXR0OFZBa21ob3JQbFJtcnl6UHI0R1dpSWNESjIyUDRjQQ?oc=5",
-    "data": "2026-12-19"
-  },
-  {
-    "id": 11,
-    "titulo": "Reforma Tributária do Consumo é tema de formação da EJEF para magistrados e assessores - Ejef - Escola Judicial Desembargador Edésio Fernandes",
-    "resumo": "Reforma Tributária do Consumo é tema de formação da EJEF para magistrados e assessores Ejef - Escola Judicial Desembargador Edésio Fernandes",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc2JscnVnSXRwY1JjRmRrSGRWaDQ2cXdQRHlvVnB5YVh0Y0JibmtqMUR5RXJySTdKOHB0NGFoYkZrVnFnZkJQYXotTGZZVDJud2UtZS1uOXpKcmlsSWo3ZGRuRnA4cG85Z2hBeVg1R1VPTENSYU1ENWowc0lxdV9zd2Jldzh2SEl4LWp1ZzBSOVBabmM?oc=5",
-    "data": "2026-12-19"
-  },
-  {
-    "id": 12,
     "titulo": "Acordo prevê adiar para março cobrança de novos tributos da reforma tributária - Campo Grande News",
     "resumo": "Acordo prevê adiar para março cobrança de novos tributos da reforma tributária Campo Grande News",
     "setor": "geral",
@@ -144,7 +84,19 @@
     "data": "2026-12-19"
   },
   {
-    "id": 13,
+    "id": 8,
+    "titulo": "A 13 dias da cobrança de novos tributos, governo Lula cede e fecha acordo para adiar reforma tributária - Repórter MT",
+    "resumo": "A 13 dias da cobrança de novos tributos, governo Lula cede e fecha acordo para adiar reforma tributária Repórter MT",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "MT",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Mato Grosso",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRkFDTlppVzN2ZlNrazJyQVBuelN5cVNGcnZMaWE1M2JTMWFnZUZ5M3U2dVFkcE91b21vUmFVbnpGcHZxNEwyOHRhQU5ZeEpBSVNmZTZMMVRZWUlZUk9pdURNeGlUSTYxaXJQbFpxem9Ia1VXZ293VUdTd2NqdGVMay1YckFKcjRsUHJ3MFNsdXZZX0NmYk5sRkF4SThVN2V3Ty1jNzJtSnQtcnhJVkFVRVV6bktjekNyQmJiNHhuTU4ydTdRZzBfX2hUaGFDT0FXYjZWZG5SdEM1dXJ6b0hzWjdlU2hQbGlobDF6VA?oc=5",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 9,
     "titulo": "Transporte de fertilizantes por ferrovia cresce 39% em MT - Gazeta Digital",
     "resumo": "Transporte de fertilizantes por ferrovia cresce 39% em MT Gazeta Digital",
     "setor": "fertilizantes",
@@ -156,19 +108,103 @@
     "data": "2026-12-19"
   },
   {
-    "id": 14,
-    "titulo": "Reforma Tributária: sistema já permite cadastro de ‘CNPJ técnico’ para pessoas físicas",
-    "resumo": "A menos de um mês para o início da implementação da Reforma Tributária sobre o Consumo, uma novidade chegou para as pessoas físicas que precisam emitir documentos fiscais. A Receita Federal disponibilizou a primeira versão das funcionalidades destinadas ao cadastramento das Pesso",
+    "id": 10,
+    "titulo": "Publicada lei que regulamenta critérios de distribuição do IBS previstos na Reforma Tributária - Goias.GOV",
+    "resumo": "Publicada lei que regulamenta critérios de distribuição do IBS previstos na Reforma Tributária Goias.GOV",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "GO",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEluN3dpbG1XSGViZkZkaHJOS19DdTgzQ1h1dVRhazduVzZiREtkVmJ6ZVJ0bmtuLUpjeHkxak83eGJzTE0ydkw1X0Voalk2YzZWNVlKdE9CdEM2enpkWlNoWkNHaHA4bWUzY1JwOUk2Nk1qV0ZfUG9uZ2U0OHJmamlHZ1RobEc1ZS1wTkVERVl4V0hyVG9lX2g5eTd6SmRuejdxMThHRVdiTzRnTGpvTGVyUmQ0S0lrT3R0TS01a1FzaWs?oc=5",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 11,
+    "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes - Portal Contábeis",
+    "resumo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes Portal Contábeis",
     "setor": "geral",
     "esfera": "reforma",
     "uf": null,
     "impacto": "baixo",
-    "fonte": "Sebrae Nacional",
-    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-sistema-ja-permite-cadastro-de-cnpj-tecnico-para-pessoas-fisicas/",
-    "data": "2026-12-18"
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGlYbmk4Sll1VVpiRHFsTWVpRXVtSnotUVpzMV9XWXgzRjZSaWFBOHVvTmxNSk8xcHpacno4bGJOOUNfTkZlam5pS0JfTzF2bFIzc0l6b1BPaFlMX0tBaWdOMEdnRXFpd3FMdXVPZU44alg4T3poZks2c3BCTHk5OEhjMU5HbzhtVTEyMEtLQVEyT3VMcXdPaHJkM2YwZ0dJY1NCU1VSMUhaY09NTEE?oc=5",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 12,
+    "titulo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027 - stf noticias",
+    "resumo": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027 stf noticias",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXR0pTMzZPMDZmVEpYWnBGUklneTFZS2RXYktuZ3RIRkNFbmNJQkxnZW5vNTB0ODRBSFE4LWx6ZTg4SFhtSWVhckUxdE9rMDR6ZnE3bDVZcldzTFVIcGc?oc=5",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 13,
+    "titulo": "Notícias | Notícias: cbs-de-10-5-o-que-muda-para-empresas-e-consumidores-em-2027 - Jornal Bom Dia",
+    "resumo": "Notícias | Notícias: cbs-de-10-5-o-que-muda-para-empresas-e-consumidores-em-2027 Jornal Bom Dia",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYV9wcHNBLUg2ejNXeHpOLXQtNVB0TXpWaEktOXN4dkJ3TEJCOEhmUzVIODdJQUFOY2xqZ28tZEVCSHpJcU5UM0pYVHM0bWJiMXZ4SUhMeXpDR3luUTZCMzk0SHIyazl0UVREY1RqU3ZXZVc2WFQ4Q05rUnNLTU1GRDRHS1dNYzRLaTNySzBzZTk5ZVVoTHpYTmV3Q2hkSTJkM2FUd0Q1b2I?oc=5",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 14,
+    "titulo": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027 - A Crítica de Campo Grande",
+    "resumo": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027 A Crítica de Campo Grande",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRm8wS09FSGNGTHNRUGJNcjBpWU55WG96cE5wQjE1elFXMGxVRWpVaHpYU2VfOUJVZUQ0QWpQOTFza0Z2NlRUZHdoQVpUVXcyWU5ZRkNfR3dtTVdoQUtJQVcxdVctVUNtSXdQYlNsekpHRE9WMkppWGQ4OUd6VTlVZmpTb3A5NGF5UHRv?oc=5",
+    "data": "2026-12-19"
   },
   {
     "id": 15,
+    "titulo": "STF mantém início da reforma tributária em janeiro de 2027 - Brasil de Fato",
+    "resumo": "STF mantém início da reforma tributária em janeiro de 2027 Brasil de Fato",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEQ0UEhRSnlaLXdzalFCNFFFT293V1JTLXhTY19WSEdTTVdIbEg4VkE4VTlWTjRRdFFTUU04RGRzYml0bDFCenNYVEJXSVVoM1dxUUp3MGZSVTNEYTZHY0tTTDFRWEdudVBseFFIRlNRMVFXSFFLcVprTDZncnlVQ1VnNnpadktaN2J0NXBadnhPRDhDNUhhTl9Fa2xCaEZVaG9RVQ?oc=5",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 16,
+    "titulo": "Receita Federal alerta que CBS e IBS não incidem sobre operações via Pix - Sobral em Revista",
+    "resumo": "Receita Federal alerta que CBS e IBS não incidem sobre operações via Pix Sobral em Revista",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzFTQnRFdFdmcEExVFdTdWFuTDlicnhGRVhTODAxb1Vha3RzbzlON1Mwb2dnSEpmVGZhTU9ONkdvSlJKX3FQSDJOSXRNVlNzWXBpb3o2eDZONUE5RWQ5UUtrS3ZKNS1Bak5abERrQWlxUkNUSWRKVXVvS05md0VvN0lFcWNlZ1hJNzE1cDVRZUo5aWZ1cXR0OFZBa21ob3JQbFJtcnl6UHI0R1dpSWNESjIyUDRjQQ?oc=5",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 17,
+    "titulo": "Reforma Tributária do Consumo é tema de formação da EJEF para magistrados e assessores - Ejef - Escola Judicial Desembargador Edésio Fernandes",
+    "resumo": "Reforma Tributária do Consumo é tema de formação da EJEF para magistrados e assessores Ejef - Escola Judicial Desembargador Edésio Fernandes",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc2JscnVnSXRwY1JjRmRrSGRWaDQ2cXdQRHlvVnB5YVh0Y0JibmtqMUR5RXJySTdKOHB0NGFoYkZrVnFnZkJQYXotTGZZVDJud2UtZS1uOXpKcmlsSWo3ZGRuRnA4cG85Z2hBeVg1R1VPTENSYU1ENWowc0lxdV9zd2Jldzh2SEl4LWp1ZzBSOVBabmM?oc=5",
+    "data": "2026-12-19"
+  },
+  {
+    "id": 18,
     "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
     "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
     "setor": "geral",
@@ -180,7 +216,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 16,
+    "id": 19,
     "titulo": "STF mantém cronograma da CBS e do IBS para 2027",
     "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
     "setor": "geral",
@@ -192,7 +228,67 @@
     "data": "2026-12-18"
   },
   {
-    "id": 17,
+    "id": 20,
+    "titulo": "Por que há uma queda de 11,5% na entrega de fertilizantes no Brasil (e que é ainda maior no RS) - GZH",
+    "resumo": "Por que há uma queda de 11,5% na entrega de fertilizantes no Brasil (e que é ainda maior no RS) GZH",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "RS",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Rio Grande do Sul",
+    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdHVOSnU5TmNsa21TeVl1TzZQa0pUeHJhajhvdDNGUUFncjBqLTJVdGZpdlVGNXdmbjd0NWhsV0xaTWdmeGgzWWhYbmlVeXQ2dURHZnBxNW11M2dvemVwWjZYaGlfVVNmV2lBdU5ScW1CVU02YldqZG43Q1c3REF4YUlNUkdta2lfUmFiV0YyODRKbXFCd1l4LUNGb2VUVG1ZUzFVdGFFbk9wcHdSMTdjOEUyT1ZrRXhGelhPcXpYVVJZZmhLcEN5bXdaeTFndTZVaEZ2TXVCSWtETWhxTTdMVENpQUVlTGYwOS1lTVNtV0sxendhY0pBX1hKeGFteFBsTG95X2plMk1uRHlQem1oMEdsY2wzamhlVUh0RDY3Vm9KYUk?oc=5",
+    "data": "2026-12-18"
+  },
+  {
+    "id": 21,
+    "titulo": "ABOL pede prorrogação de crédito de ICMS e adiamento da Reforma Tributária para 2027 - bra1.com.br",
+    "resumo": "ABOL pede prorrogação de crédito de ICMS e adiamento da Reforma Tributária para 2027 bra1.com.br",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "SP",
+    "impacto": "medio",
+    "fonte": "Google Noticias - Sao Paulo",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEliRFZjYWZyRDJQUm9UUUdET0ljTHZ1UURtZlRLQTJkLXFvZl9OUy1QNUFXc1ZGb3RYV0VmZElqT1p2ck9DMkMxelpGMzdhQkRQSGFPazZtcHhqUTlPM0tyTXlnQjNzZWVvN0psUEZraHVGZ2U1WE82Tm1QNWoyRF9hUDJ4NE1fYW4yblpkWVNNT3hoNUotV2tRa3ppOG9nanZoWVNYN092Z3dTSHpReGNSaGVoOHY4X2FESVd2dVN2eFlsZXc?oc=5",
+    "data": "2026-12-18"
+  },
+  {
+    "id": 22,
+    "titulo": "TJ-GO acolhe tese da PGE-GO e mantém IBS e CBS na base de cálculo do ICMS – PGE - Goias.GOV",
+    "resumo": "TJ-GO acolhe tese da PGE-GO e mantém IBS e CBS na base de cálculo do ICMS – PGE Goias.GOV",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "GO",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Goias",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjYwdzZuazRHZ0lvOTBEU2oxNjRGQzNnV0NfVk5fZTBsZG56V21vWGx6clJPVFdjTDZKQ2taZUNPUEloRzg1R3NTTmNmNEFLU1RpcEN3RDIySnZPUE9SS1M5N0hRZWo0UzdyTkdXcjFlY2FRN1NIUURiX2JSQVlGY3J6bXN6MHkzRU1pZV80RWVqSEYwdWRIVmNjODg4YklsNXJySUJEUVJlaGdN?oc=5",
+    "data": "2026-12-18"
+  },
+  {
+    "id": 23,
+    "titulo": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões - Revista Cultivar",
+    "resumo": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões Revista Cultivar",
+    "setor": "fertilizantes",
+    "esfera": "estadual",
+    "uf": "MS",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Mato Grosso do Sul",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHFiUzJEUERPTHE3U1l1ZkZoNXpfZGtTTjNSVFdXeG5qeG5PRnNIRjA3R25hRVBtSWtEaUpSdG1nZ1Q1QUhiQXF5Sk5iOXNvRXpDZllWZHBWQ2Q3RGRXajJKYS1CSlA2OFVURVYxWms0RXJfbnZ4UXpFZzdWUE8wSDNsY3QyWnM0dl8yOE1XWjRVRVNFOG1EUGJoSXNUY1A2SmV1c041Ml8?oc=5",
+    "data": "2026-12-18"
+  },
+  {
+    "id": 24,
+    "titulo": "Reforma Tributária: sistema já permite cadastro de ‘CNPJ técnico’ para pessoas físicas",
+    "resumo": "A menos de um mês para o início da implementação da Reforma Tributária sobre o Consumo, uma novidade chegou para as pessoas físicas que precisam emitir documentos fiscais. A Receita Federal disponibilizou a primeira versão das funcionalidades destinadas ao cadastramento das Pesso",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Sebrae Nacional",
+    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-sistema-ja-permite-cadastro-de-cnpj-tecnico-para-pessoas-fisicas/",
+    "data": "2026-12-18"
+  },
+  {
+    "id": 25,
     "titulo": "Reporto: Receita e CGIBS regulamentam transferência de bens",
     "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
     "setor": "geral",
@@ -204,7 +300,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 18,
+    "id": 26,
     "titulo": "STF confirma início da cobrança de CBS e IBS em janeiro de 2027 - stf noticias",
     "resumo": "STF confirma início da cobrança de CBS e IBS em janeiro de 2027 stf noticias",
     "setor": "geral",
@@ -216,7 +312,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 19,
+    "id": 27,
     "titulo": "STF mantém cronograma da CBS e do IBS para 2027 - Portal Contábeis",
     "resumo": "STF mantém cronograma da CBS e do IBS para 2027 Portal Contábeis",
     "setor": "geral",
@@ -228,7 +324,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 20,
+    "id": 28,
     "titulo": "STF forma maioria para manter cobrança de IBS e CBS em 2027 - Migalhas",
     "resumo": "STF forma maioria para manter cobrança de IBS e CBS em 2027 Migalhas",
     "setor": "geral",
@@ -240,7 +336,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 21,
+    "id": 29,
     "titulo": "Reforma Tributária: Definida as Alíquotas de IBS/CBS do Frete Tomados de Autônomo não Contribuinte ou Enquadrados como MEI - LegisWeb",
     "resumo": "Reforma Tributária: Definida as Alíquotas de IBS/CBS do Frete Tomados de Autônomo não Contribuinte ou Enquadrados como MEI LegisWeb",
     "setor": "geral",
@@ -252,19 +348,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 22,
-    "titulo": "TJ-GO acolhe tese da PGE-GO e mantém IBS e CBS na base de cálculo do ICMS – PGE - Goias.GOV",
-    "resumo": "TJ-GO acolhe tese da PGE-GO e mantém IBS e CBS na base de cálculo do ICMS – PGE Goias.GOV",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": "GO",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjYwdzZuazRHZ0lvOTBEU2oxNjRGQzNnV0NfVk5fZTBsZG56V21vWGx6clJPVFdjTDZKQ2taZUNPUEloRzg1R3NTTmNmNEFLU1RpcEN3RDIySnZPUE9SS1M5N0hRZWo0UzdyTkdXcjFlY2FRN1NIUURiX2JSQVlGY3J6bXN6MHkzRU1pZV80RWVqSEYwdWRIVmNjODg4YklsNXJySUJEUVJlaGdN?oc=5",
-    "data": "2026-12-18"
-  },
-  {
-    "id": 23,
+    "id": 30,
     "titulo": "STF mantém início da reforma tributária em janeiro de 2027 - Agência Brasil",
     "resumo": "STF mantém início da reforma tributária em janeiro de 2027 Agência Brasil",
     "setor": "geral",
@@ -276,7 +360,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 24,
+    "id": 31,
     "titulo": "Advogada aponta riscos em vedação à compensação de créditos da CBS - Migalhas",
     "resumo": "Advogada aponta riscos em vedação à compensação de créditos da CBS Migalhas",
     "setor": "geral",
@@ -288,7 +372,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 25,
+    "id": 32,
     "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027 - Portal Contábeis",
     "resumo": "Drawback dispensa habilitação extra para IBS e CBS até 2027 Portal Contábeis",
     "setor": "geral",
@@ -300,7 +384,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 26,
+    "id": 33,
     "titulo": "STF mantém início da reforma tributária em janeiro de 2027 - Migalhas",
     "resumo": "STF mantém início da reforma tributária em janeiro de 2027 Migalhas",
     "setor": "geral",
@@ -312,7 +396,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 27,
+    "id": 34,
     "titulo": "O paradoxo da reforma tributária: IBS e CBS na base de cálculo do ICMS - Migalhas",
     "resumo": "O paradoxo da reforma tributária: IBS e CBS na base de cálculo do ICMS Migalhas",
     "setor": "geral",
@@ -324,7 +408,7 @@
     "data": "2026-12-18"
   },
   {
-    "id": 28,
+    "id": 35,
     "titulo": "Crédito presumido de CBS e IBS para produtor rural tem percentuais definidos - Consultor Jurídico",
     "resumo": "Crédito presumido de CBS e IBS para produtor rural tem percentuais definidos Consultor Jurídico",
     "setor": "agronegocio",
@@ -333,90 +417,6 @@
     "impacto": "baixo",
     "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlVfMzJzTVJIZ1VfWGIwaUJ3QmdUQkNBbTZxWmR5NkdfMTlUckd5NU94M012djRQM1plZ2RPVDRkMDVsZ3Bid0xhQmxpQnRpQndZU003Wnc3Qk9SSy1NQ3ZBNGNMQTVtVFl2X3ljOGhVNHBXSXU5QnBSTXJ1amVSekdHbTd1SmVJdjZlMmFCN2QxbEV5dWVUNi1EUEN0TnFXNENEV3pZbW9qdFRtMVp1TDJRNlVraHQ2Unc?oc=5",
-    "data": "2026-12-18"
-  },
-  {
-    "id": 29,
-    "titulo": "Receita Federal limita uso de outros tributos para compensar CBS - Folha de S.Paulo",
-    "resumo": "Receita Federal limita uso de outros tributos para compensar CBS Folha de S.Paulo",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdThkTzBSSl9rb0tOaXdqZTVTWDJOd3JxYjNEQ3loZUtubFdwSGhFRkg4VjF1ZkM3QkFSSFhwcE1Ebm13UmxTekdaUVpybUpRVklSTUltSThjMHVzUWh2OW90RWxXSFNrdWItQ1FmVjdyUDdjM2kwZDJmVWlHMGxuYmtjU2Q0MmZEZlhZaWswbDdTZmg1c21PeUoyLWljVUg4VjIxVWhCeFBJUnlvX3lzMVZyY0txdDQ?oc=5",
-    "data": "2026-12-18"
-  },
-  {
-    "id": 30,
-    "titulo": "Simples híbrido pode ter redutor de IBS e CBS - Portal Contábeis",
-    "resumo": "Simples híbrido pode ter redutor de IBS e CBS Portal Contábeis",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0k3aTBSVWpIQWgxN0ZrUUlULVVfZ2VMcTdhZi1IWDdNWkxqU1lnZ1R6elI5ZkN3SnEyOFVEM0NSLW9Nc0VSUzJzNEhGTVBBQVhkM2dpQXpCeTJKZkRsdzZnNmlRZHJmaXU1ckFaUHdxRk4yR0ZmNlBkNjJWc3RabXIyUDBKX0RKWl9BSi1Ya2tNbXc?oc=5",
-    "data": "2026-12-18"
-  },
-  {
-    "id": 31,
-    "titulo": "Receita restringe uso de créditos para pagamento da CBS - Demarest",
-    "resumo": "Receita restringe uso de créditos para pagamento da CBS Demarest",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPendYZkRFXzZRZ2p1S1hYaVdUNl95VGVINjNrN2xxMWthMjNpa2FOT0pGNlljSHYtQWlqNEVNa1dFWmVZY0xGdW5mVVVPZWRTRjVxMXpjb2Z4MHFhSzhrZktXRXd5S3hSdWk5ZTJyX1NLSkNMVklUMFJvUEJnT2U1UzBuQXFJbEVwSmpMZQ?oc=5",
-    "data": "2026-12-18"
-  },
-  {
-    "id": 32,
-    "titulo": "Reforma Tributária reparte IBS de consórcios públicos entre municípios - Congresso em Foco",
-    "resumo": "Reforma Tributária reparte IBS de consórcios públicos entre municípios Congresso em Foco",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYU41V3NqU2N2ZW52MFZFbmlSNW94VGQyV18yQ2Y0d1VhWUg0Y0hRVnNxQXEwREhJRlQ0eGhkVmUycnhMRHVnbVI1UjJSZzVsZXRkMTVFbHI5VXVrOEJxSDJrVzJRT1IwT0dma3FQZVRYeEQ3bUVzek9Odzc1YzdVOHNBQjVuaGs0WFpDNFQycWpGY2lxczZnT1V2QnI3Q1BSSjliTnFMbm10aVkyZksxaE10aGxaVXpFcXg4?oc=5",
-    "data": "2026-12-18"
-  },
-  {
-    "id": 33,
-    "titulo": "Receita Federal publica cartilha com regras da CBS e esclarecimentos sobre a reforma - Canal Rural",
-    "resumo": "Receita Federal publica cartilha com regras da CBS e esclarecimentos sobre a reforma Canal Rural",
-    "setor": "agronegocio",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2kxd0wzV3VGRGlFSmRybkktdlkzX1RzTHplY2RDX3I4V1ZLNGpIMnJYTl9ZdThSRmtCZWlzWUlJejhvaGJHTDhqU3ZFY1AyVE9oOVdpOVk1anNpY2t5NFExUXlKWDI2RkN5S3JKeS1OQ3ZaZ0VDd2xDVkhwUmNZdHpiaTB2SU14YVRUSTlTUmhDZ1hDR2N3ZVR1NE1wVWRSbllMZ2lxc2xiZDdNMUstYVNUUEhkUjNaM3lfcVZ4YloxQQ?oc=5",
-    "data": "2026-12-18"
-  },
-  {
-    "id": 34,
-    "titulo": "Receita dispensa nova habilitação ao Padis na transição para a CBS - TeleSíntese",
-    "resumo": "Receita dispensa nova habilitação ao Padis na transição para a CBS TeleSíntese",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOVU1eENLSUxrT3dsei15MXY0eHNkbDZLMGdhWHphVFN2Z0Z1aFpnTDY3N0RreGMydXNEVG5SZ29mLXBmaFlrR1E2dUltUGJQOGxfd0Nfd3J2aElrQ1dESjhuUHN1cXZTZmR1U1hUNVUzQVRlRGk1alFBc0pJZFFlc2hWTy1GMFduSW9qSnZhT1pLWFNvYV9sX3lR?oc=5",
-    "data": "2026-12-18"
-  },
-  {
-    "id": 35,
-    "titulo": "Receita restringe uso de créditos para pagamento da CBS - Valor Econômico",
-    "resumo": "Receita restringe uso de créditos para pagamento da CBS Valor Econômico",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVFRy1iY09feXl2em90TE5ZTnB5TC1IaVNhWGd4bldiNlR4QWhPRElVTjlodlNHTEF3cDQ1ZDdQVHdFUVIzaXRsZlUtb1o1MFJnUHdWRGZVNkwzbmFVcUtXUy0wY0FXY2hySGZUYWY5blpYS1F2YzVYYTNSenA3NXhsaEVaZXhUNnBoc2s3aG5LZTE0dk4yR2NCZlItQkNzMWZ2X1N5ZzlNeGFNYmEyMU1Na25sZ9IBxAFBVV95cUxQVU1VMldHR0xZLTVMbUZGcVBZNDZpbzdDS091QlNLSlVSdzlfdS1GUzFyQUFwVV9reVdBeGVZQ19ZcllLZ2JmMXYxWTNUMk9nNy15VlAyUFlFZENZdlRCd1daR0F3RThuYkhXN3UxWjJJVFcwSzdnb2E5WnNYZndSVzBrTUQ2RGFIcmRiNV9RcVNVcVI0MnZNOERSUnB6ZUx5Zl9ZRlFtNlF0U0RFbmJQeEpVcEVVd3NlZXd2a1lIckdHTmJl?oc=5",
     "data": "2026-12-18"
   }
 ]
