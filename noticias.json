@@ -1,6 +1,102 @@
 [
   {
     "id": 1,
+    "titulo": "Regulamentação do Imposto Seletivo inclui veículos elétricos e híbridos na cobrança a partir de 2027 - Portal VV8",
+    "resumo": "Regulamentação do Imposto Seletivo inclui veículos elétricos e híbridos na cobrança a partir de 2027 Portal VV8",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObWdpZGhUSGpOUG5OV0VyOGp3UkV6bHBSbEdheWJBeHBDVTlCQmhlaE1WemxQMmpRNmZTNjBUY2NqQVEyelItRDhIM19FeWFKVDNUUHllaHphcGpoT2RIa0RuQXJKR3BLY1hXLUlfVEtwbXU0dGlxN0ZzRWFIV011YTNqZGg4WEhZUVF6MERYY3VZTWlSejFfWWRwXzI5bG81d3J0U0xJRTkxeWVjUHBBOFJfTlpKbkRlNXpxQVZveWVNX1NKcURYUXlZMVBvNzBubVB2X3NR?oc=5",
+    "data": "2026-12-26"
+  },
+  {
+    "id": 2,
+    "titulo": "Receita e Comitê do IBS mantêm calendário de notas fiscais em janeiro - Tribuna do Sertão",
+    "resumo": "Receita e Comitê do IBS mantêm calendário de notas fiscais em janeiro Tribuna do Sertão",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMDNKcFdnU3NIVnRFX3RYNlY4TUZqcEZVRmJFQUpRUHVmVUFldFRoSktOa3JaTUFZRzR0akoxUkFkNlRHdWxuekR3eHhLUWhsSEZFcXRnQlRpc2hxRkhMMXZ1ZjNzVEg0dGFpSmdQcWNRUGVyV3pwOGNCUkk1NUVXbTU1X1VuTUMwbXVyUkZueldLWVJWVm9fLWRydHZQWFpualZVdDFTNGNfcy1rSUsxMmh1UmZqakZ0Q25KMGNEUlpkX2Vqb3ZfWmNZbVc?oc=5",
+    "data": "2026-12-26"
+  },
+  {
+    "id": 3,
+    "titulo": "Maranhão: Brandão envia à Assembleia regras para dividir o novo imposto IBS entre os 217 municípios - cachorraotv.com.br",
+    "resumo": "Maranhão: Brandão envia à Assembleia regras para dividir o novo imposto IBS entre os 217 municípios cachorraotv.com.br",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "MA",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaDQ0TXNUYTRGZVQyUXBNQUM4UjdFWm1MaG12eldOWVRqdlhrUnlKSy1UbkdIYVpZOW1NenExMjFXOWs4dENNWXFoZzZMYlczaTI2bEMwdkdCenlveWQ1eXo0S3FmazJFX2JiX2Frc3FZaEhfNHRvOWJXMjVpMnA3aWVfRjJzQm0xMXJZNklvNVVfLTljbHdFYUFEa3c4NGJyaTJmZWJFdy1neDBOc25iOG1qWXBzenRQWTFETC12S0RZdzVZODBLNXBTanF4UVM2WWJJeGZVVWNVeUhZVUxxSmZWeHp6eVdyX3c?oc=5",
+    "data": "2026-12-26"
+  },
+  {
+    "id": 4,
+    "titulo": "Imposto Seletivo pode encarecer carros em 2027, inclusive elétricos - R7 Entretenimento",
+    "resumo": "Imposto Seletivo pode encarecer carros em 2027, inclusive elétricos R7 Entretenimento",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQjdYOXZuQk5jVmVCdDVJWHd5TDY0V29zTlFBTjFmclZHblFfN0VLU2o4dmxqMlpQTEtPTnJHOW1jZ1JKWExoUXlfRlBacVJKT2QxUElyblFUZTBocllBNkxOcWRjcDV3TjUzYTUwdnNpOXZJUzljZHBVWEcyM2w2QUJhenFqeTlTZmUwUno1TU9waFRGZVVaeE8zeEZyTnF6SmZmNWoxbF9jSnc1Z2d1b1R4UUptOXVPYU5Nc2ZtdFU4VmV3T0s3NERyOA?oc=5",
+    "data": "2026-12-26"
+  },
+  {
+    "id": 5,
+    "titulo": "Reforma tributária ganha dois meses, mas créditos de PIS e Cofins já pedem atenção - CartaCapital",
+    "resumo": "Reforma tributária ganha dois meses, mas créditos de PIS e Cofins já pedem atenção CartaCapital",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc216VEFPQUxuNVhpanU5TXFzeWtJZG9qb2IzdUExb0ViNEVIb01NblpiaFJ3S1RHalJmcW1DbHhMNndNa0FoQkVZMXpla2JoMHE4TFdzM3hCOWhqM21WR1dTY1AyeVhuaU4taHE0N2hWM1lNU2hLYjBYbm5EWWtxZjR5UUtOWV8xU1RVZVZnZVpiemlpYmVYeDMwTQ?oc=5",
+    "data": "2026-12-26"
+  },
+  {
+    "id": 6,
+    "titulo": "Empresas terão de destacar CBS de 10,4% e IBS de 0,1% nas notas a partir de janeiro, mesmo sem cobrança - JBNEWS",
+    "resumo": "Empresas terão de destacar CBS de 10,4% e IBS de 0,1% nas notas a partir de janeiro, mesmo sem cobrança JBNEWS",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1lCTkFzYnlabmxwNFdacWUteDdZYVIyc0dIS1JERElpUE1MM2tnWmNxaFMwRnNYVnhLdW9RZnVacnNPcm83endnZW5BeS1FY3o3bXlJX3FIUUtySU9aX0ZhemM1dGRadXhURE9fUGNLWjAwRWFvdnEwODNyMkI4TW1PdnNUNVBQcDNpT0l2VUp2bklNMkNQeGpmWGVlRnp1bUVHZHloR3NjcDlJOGlIbGF6Z2RRZ0xaMnZWdmZxV0Y?oc=5",
+    "data": "2026-12-26"
+  },
+  {
+    "id": 7,
+    "titulo": "OAB pede adiamento dos novos tributos da reforma tributária para 2028 - Click Guarulhos",
+    "resumo": "OAB pede adiamento dos novos tributos da reforma tributária para 2028 Click Guarulhos",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXFoaVlCQTRUcHUyeVlvU2tyMkQtZ1Z6TS1hSlRfZWVSN0xGbHRpUFAxZGhGd1hPWTNBN0lHR3NwM2VfZUh3QTJlRmgza3NUamt4Wjd5UXlDeWpEaGZOV0RBUVJWU3NxcFlhNUlOS1dsNDFnSjhxN0E4OG4tVmJBZjRPcl8xZU9oZl9fYjRkQS04V1hDeXdKUlpBTU9PSlVBbE5QUDItblNPQlpLaDdSdHVyU1JLUQ?oc=5",
+    "data": "2026-12-26"
+  },
+  {
+    "id": 8,
+    "titulo": "Adiamento da reforma tributária pode custar R$ 11,3 bilhões à União e acirra disputa sobre ICMS no Paraná - Gazeta do Paraná",
+    "resumo": "Adiamento da reforma tributária pode custar R$ 11,3 bilhões à União e acirra disputa sobre ICMS no Paraná Gazeta do Paraná",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "PR",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Parana",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMEs1d2U0bVdrb0pONjU2Y2ZXM1JUTXFTOUJybDlpQmwtUl9oUFMzaEEydFYySngtYlNBaTM3eUVHNUFnQXMzc3VFenQwY21ZZXpqUlo2RS1BdnVXNWNwdm9tQU9PMjN5NUlFWGxIc3ZBVVVEZ1pjeGR2SHFaT1FhSVJfV0pJbkQ2UXdSRHhZSlRUazN2bWRuODFPbWcwODVYeGNvbDZRUkhJdkxWcERONnR0b1pCaFhSbDN3Z2lKVHdMRURVbWNMYVF0dnFDTEE?oc=5",
+    "data": "2026-12-26"
+  },
+  {
+    "id": 9,
     "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
     "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
     "setor": "geral",
@@ -12,7 +108,7 @@
     "data": "2026-12-25"
   },
   {
-    "id": 2,
+    "id": 10,
     "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS - Portal Contábeis",
     "resumo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS Portal Contábeis",
     "setor": "geral",
@@ -24,7 +120,7 @@
     "data": "2026-12-25"
   },
   {
-    "id": 3,
+    "id": 11,
     "titulo": "Aviso Importante: Adiamento da CBS/IBS e da nossa Live - RECIVIL",
     "resumo": "Aviso Importante: Adiamento da CBS/IBS e da nossa Live RECIVIL",
     "setor": "geral",
@@ -36,7 +132,19 @@
     "data": "2026-12-25"
   },
   {
-    "id": 4,
+    "id": 12,
+    "titulo": "Cobrança de novos impostos da reforma tributária começa em março de 2027 - Gazeta do Paraná",
+    "resumo": "Cobrança de novos impostos da reforma tributária começa em março de 2027 Gazeta do Paraná",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": "PR",
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Parana",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmJoRk1odDFaODdoMWppYmFOczZnT05LTFVUWmp6S2NQb3VLN0xVbXpQbmtQRFdiR2YzWl9HaTBZWUlsek9lWFA5YVRkWGw3NEtmNVF2T2s4bEVtSE5mdWRGLTN3RU9JWHNZTUNOVjlLa2t3QmpOQ0tWYlNZNG1zUEFrMktjd1ZobnlLSTJJM1cxaUVxeWI4d29kSzk2NkliejlPNk40dmZLMXExYjA0?oc=5",
+    "data": "2026-12-25"
+  },
+  {
+    "id": 13,
     "titulo": "Empresas podem aproveitar créditos de PIS e Cofins na CBS - InvestNews",
     "resumo": "Empresas podem aproveitar créditos de PIS e Cofins na CBS InvestNews",
     "setor": "geral",
@@ -48,7 +156,7 @@
     "data": "2026-12-25"
   },
   {
-    "id": 5,
+    "id": 14,
     "titulo": "PLP 342/2026: diferimento do IBS e da CBS nos produtos in natura como exigência de neutralidade - Consultor Jurídico",
     "resumo": "PLP 342/2026: diferimento do IBS e da CBS nos produtos in natura como exigência de neutralidade Consultor Jurídico",
     "setor": "geral",
@@ -60,7 +168,7 @@
     "data": "2026-12-25"
   },
   {
-    "id": 6,
+    "id": 15,
     "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para as empresas - Folha do ABC",
     "resumo": "Reforma Tributária fica para março de 2027; saiba o que muda para as empresas Folha do ABC",
     "setor": "geral",
@@ -72,55 +180,7 @@
     "data": "2026-12-25"
   },
   {
-    "id": 7,
-    "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
-    "resumo": "Iniciativa busca ampliar diálogo e segurança jurídica na implementação da Reforma Tributária.",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Receita Federal",
-    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
-    "data": "2026-12-24"
-  },
-  {
-    "id": 8,
-    "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
-    "resumo": "Resumo nao disponivel na fonte original.",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Receita Federal",
-    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
-    "data": "2026-12-24"
-  },
-  {
-    "id": 9,
-    "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
-    "resumo": "O prazo para adaptação à Reforma Tributária segue até o dia 28 de fevereiro de 2027. A confirmação do início das novas regras para o dia 1º de março de 2027 foi feita nesta quarta-feira (23), em nota conjunta divulgada pela Receita Federal e pelo Comitê Gestor do IBS. Com isso, s",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Sebrae Nacional",
-    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
-    "data": "2026-12-24"
-  },
-  {
-    "id": 10,
-    "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
-    "resumo": "Quase oito em cada dez microempreendedores individuais (MEIs) devem sentir menos os efeitos da Reforma Tributária, que começa nova fase de implementação em 2027. É o que indica a 14ª edição da Pesquisa Pulso dos Pequenos Negócios, realizada pelo Sebrae entre novembro e dezembro. ",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Sebrae Nacional",
-    "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
-    "data": "2026-12-24"
-  },
-  {
-    "id": 11,
+    "id": 16,
     "titulo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
     "resumo": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-t",
     "setor": "geral",
@@ -132,19 +192,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 12,
-    "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS - Governo Federal",
-    "resumo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS Governo Federal",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRnEtb2NWdjlxeDJMYUNCTDdhWld5RWsteWJ5bkd4OEtac1FSOW1RTHZqaHJVWC0yTzUzRW4ybVZPc1V1UTBOQ01nWFVWUUlkb2JYOEhpYlNjQ0VqSXFtZ0FIVTFZaDFJenZXOWRjMVJuamV2a1BSWVJpWk1ZenVSRVdXNzBOc1MxTi1CWkZvWVhIWXhsa3h3S3ZhU0ozbVN6Tm9ub1hYbG40N2cyc0wwdHRnMzdBNWlGRlNyNUFtWjlOaFJEaVNBU2NmZGhkbUZ3cHpXV3lybnFhcm5BbWxxT2NGVnpJajlBbk9Tb2xMU0lxUQ?oc=5",
-    "data": "2026-12-24"
-  },
-  {
-    "id": 13,
+    "id": 17,
     "titulo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais - Portal Contábeis",
     "resumo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais Portal Contábeis",
     "setor": "geral",
@@ -156,7 +204,67 @@
     "data": "2026-12-24"
   },
   {
-    "id": 14,
+    "id": 18,
+    "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
+    "resumo": "Iniciativa busca ampliar diálogo e segurança jurídica na implementação da Reforma Tributária.",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
+    "data": "2026-12-24"
+  },
+  {
+    "id": 19,
+    "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+    "resumo": "Resumo nao disponivel na fonte original.",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+    "data": "2026-12-24"
+  },
+  {
+    "id": 20,
+    "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
+    "resumo": "O prazo para adaptação à Reforma Tributária segue até o dia 28 de fevereiro de 2027. A confirmação do início das novas regras para o dia 1º de março de 2027 foi feita nesta quarta-feira (23), em nota conjunta divulgada pela Receita Federal e pelo Comitê Gestor do IBS. Com isso, s",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Sebrae Nacional",
+    "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
+    "data": "2026-12-24"
+  },
+  {
+    "id": 21,
+    "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
+    "resumo": "Quase oito em cada dez microempreendedores individuais (MEIs) devem sentir menos os efeitos da Reforma Tributária, que começa nova fase de implementação em 2027. É o que indica a 14ª edição da Pesquisa Pulso dos Pequenos Negócios, realizada pelo Sebrae entre novembro e dezembro. ",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Sebrae Nacional",
+    "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
+    "data": "2026-12-24"
+  },
+  {
+    "id": 22,
+    "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS - Governo Federal",
+    "resumo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS Governo Federal",
+    "setor": "geral",
+    "esfera": "reforma",
+    "uf": null,
+    "impacto": "baixo",
+    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRnEtb2NWdjlxeDJMYUNCTDdhWld5RWsteWJ5bkd4OEtac1FSOW1RTHZqaHJVWC0yTzUzRW4ybVZPc1V1UTBOQ01nWFVWUUlkb2JYOEhpYlNjQ0VqSXFtZ0FIVTFZaDFJenZXOWRjMVJuamV2a1BSWVJpWk1ZenVSRVdXNzBOc1MxTi1CWkZvWVhIWXhsa3h3S3ZhU0ozbVN6Tm9ub1hYbG40N2cyc0wwdHRnMzdBNWlGRlNyNUFtWjlOaFJEaVNBU2NmZGhkbUZ3cHpXV3lybnFhcm5BbWxxT2NGVnpJajlBbk9Tb2xMU0lxUQ?oc=5",
+    "data": "2026-12-24"
+  },
+  {
+    "id": 23,
     "titulo": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027 - Folha de S.Paulo",
     "resumo": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027 Folha de S.Paulo",
     "setor": "geral",
@@ -168,7 +276,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 15,
+    "id": 24,
     "titulo": "Carvão gaúcho pode ganhar novos investimentos em fertilizantes, terras raras e captura de carbono em 2027 - Jornal O Sul",
     "resumo": "Carvão gaúcho pode ganhar novos investimentos em fertilizantes, terras raras e captura de carbono em 2027 Jornal O Sul",
     "setor": "fertilizantes",
@@ -180,7 +288,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 16,
+    "id": 25,
     "titulo": "Reforma tributária muda cobrança de impostos e pode reduzir inadimplência no agronegócio - Vivente Andante",
     "resumo": "Reforma tributária muda cobrança de impostos e pode reduzir inadimplência no agronegócio Vivente Andante",
     "setor": "agronegocio",
@@ -192,7 +300,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 17,
+    "id": 26,
     "titulo": "Senado aprova adiamento do IBS e da CBS no agro que vai proteger capital de giro em Mato Grosso - Cliquef5",
     "resumo": "Senado aprova adiamento do IBS e da CBS no agro que vai proteger capital de giro em Mato Grosso Cliquef5",
     "setor": "agronegocio",
@@ -204,7 +312,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 18,
+    "id": 27,
     "titulo": "Reforma tributária: CBS e IBS só começam a ser cobrados em 1º de março de 2027 - Jornal Plural",
     "resumo": "Reforma tributária: CBS e IBS só começam a ser cobrados em 1º de março de 2027 Jornal Plural",
     "setor": "geral",
@@ -216,7 +324,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 19,
+    "id": 28,
     "titulo": "Emissor Nacional da NFS-e passa a contemplar operações da Reforma Tributária em ambiente de teste - Confederação Nacional de Municípios (CNM)",
     "resumo": "Emissor Nacional da NFS-e passa a contemplar operações da Reforma Tributária em ambiente de teste Confederação Nacional de Municípios (CNM)",
     "setor": "geral",
@@ -228,7 +336,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 20,
+    "id": 29,
     "titulo": "Reforma Tributária: NFGas Nota Técnica 2027.001 v1.0 - LegisWeb",
     "resumo": "Reforma Tributária: NFGas Nota Técnica 2027.001 v1.0 LegisWeb",
     "setor": "geral",
@@ -240,7 +348,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 21,
+    "id": 30,
     "titulo": "Reforma Tributária: Prorrogação do prazo para obrigatoriedade de emissão de documentos fiscais eletrônicos - LegisWeb",
     "resumo": "Reforma Tributária: Prorrogação do prazo para obrigatoriedade de emissão de documentos fiscais eletrônicos LegisWeb",
     "setor": "geral",
@@ -252,7 +360,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 22,
+    "id": 31,
     "titulo": "Reforma tributária e ajuste fiscal: para quem vai o presente de Natal? - Congresso em Foco",
     "resumo": "Reforma tributária e ajuste fiscal: para quem vai o presente de Natal? Congresso em Foco",
     "setor": "geral",
@@ -264,7 +372,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 23,
+    "id": 32,
     "titulo": "Receita abre canal para manifestações sobre aplicação da CBS no PNCT 2027 - Tribuna do Sertão",
     "resumo": "Receita abre canal para manifestações sobre aplicação da CBS no PNCT 2027 Tribuna do Sertão",
     "setor": "geral",
@@ -276,7 +384,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 24,
+    "id": 33,
     "titulo": "Receita Federal e CGIBS confirmam adiamento da reforma tributária para março de 2027 - O Estado CE",
     "resumo": "Receita Federal e CGIBS confirmam adiamento da reforma tributária para março de 2027 O Estado CE",
     "setor": "geral",
@@ -288,7 +396,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 25,
+    "id": 34,
     "titulo": "Invent Software aponta que 48,8% das empresas erram destaque da CBS antes da fase de 2027 - Brasil Inovador",
     "resumo": "Invent Software aponta que 48,8% das empresas erram destaque da CBS antes da fase de 2027 Brasil Inovador",
     "setor": "geral",
@@ -300,7 +408,7 @@
     "data": "2026-12-24"
   },
   {
-    "id": 26,
+    "id": 35,
     "titulo": "IBS e CBS: o que muda para empresas com adiamento? - InvestNews",
     "resumo": "IBS e CBS: o que muda para empresas com adiamento? InvestNews",
     "setor": "geral",
@@ -309,114 +417,6 @@
     "impacto": "baixo",
     "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40eUJHdzZyb2YtMTY0YnpvOWVFa2tqTHFraFIyVUE1ZzdnUU8xclZVTjB1ejE2YUhQZDZHZFFoelFtOU5XYkpScDgzR2VNellHa0x2U2t5U0pfaEhNNVV0MmRJMV9id9IBa0FVX3lxTE5HQkZfVnFsb2h4U1pqR0U5dXh4d2VUVmc5alJ0bFpQeFNFLTA5NV9ZWTRBRFV4NFR2UXZIV3d5YlgzTk5JVHY1R0N5clp0REdvYTBadGV5UU5mUnBFTTIxZGp1TGxxQklmc1NB?oc=5",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 27,
-    "titulo": "Agro comemora adiamento do IBS e da CBS no Congresso - Diario de Cuiabá",
-    "resumo": "Agro comemora adiamento do IBS e da CBS no Congresso Diario de Cuiabá",
-    "setor": "agronegocio",
-    "esfera": "reforma",
-    "uf": "MT",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Mato Grosso",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmpLMlBBcjdYSUxYbi0xN25QVV9MVlk5R01hZTdvRllVTGFmSFlXRkV3bl9Eekxud3N0YlpWVVJoNjJnSXVVT21IOEM5RFkzOGJoMjJoSHdTU0xFLU56ckRsZFpKZzRVTktDMlZSTXlhUVVkYUw3VVJEaGM0QTFCWE92TjVmSUwwLVZodjRnc1A5QmhaZUEtMUhsR3N1cHM4ZWM4MA?oc=5",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 28,
-    "titulo": "Fertilizantes caros atrasam compras para a safrinha de milho, e importações caem 17% em novembro - Estação Livre MT",
-    "resumo": "Fertilizantes caros atrasam compras para a safrinha de milho, e importações caem 17% em novembro Estação Livre MT",
-    "setor": "fertilizantes",
-    "esfera": "estadual",
-    "uf": "MT",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Mato Grosso",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWt3WDBpTEZLenRMZEc2eklJYmYxdW1FYmpwQTdvcjNnTTMwQTk1bzdpbVBOREdLRjhnRXhjcWNoYUE0aTB3S1ZDTmlBdUp6MnJBRmdHNTEwRm0ybmZaZDIzTkUtR1FLOGlocHg5emtERzF3d01jc1pET1FTSkkzd2lCNUFUWVBJOFZVUkVQMUtTMTc2dEd4Q1V3WEpiWHpDV01aekNtd2QyVGZXTGdMaXN6VGhIYVd1cDdYYWpCQVFEYm8?oc=5",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 29,
-    "titulo": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
-    "resumo": "Resolução CGSN nº 199 define quando empresas do Simples devem ajustar IBS e CBS e como apurar os tributos enquanto faltarem dados de receita e folha em 2027. Leia mais em https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-ap",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Portal Contabeis",
-    "link": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 30,
-    "titulo": "O que muda na Reforma Tributária em janeiro e o que só vale em março",
-    "resumo": "Conteúdo verificado pela IOB Consultoria Atualizado em 23/12/2026 A cobrança da CBS (Contribuição sobre Bens e Serviços), das novas alíquotas do IBS (Imposto sobre Bens e Serviços) e do Imposto Seletivo, no âmbito da Reforma Tributária, foi adiada de 1º de janeiro para 1º de març",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "alto",
-    "fonte": "IOB Noticias",
-    "link": "https://noticias.iob.com.br/reforma-tributaria-o-que-muda-em-janeiro/",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 31,
-    "titulo": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás - JOTA Info",
-    "resumo": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás JOTA Info",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": "GO",
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUFVck84Z1d1SHdSYlR4OHJOZl80VnRZdzRTUVFLMm5mU0llYWpJcEVGRXRmZXVoTXVDYW9TREtKbW1fbTNQM0JNd3cxa2gzNmV3WXlSbFRZMHEwd0w4aEFWQzQ1S1FYRW1qS2lIejFOY0MzMTJieTU2VW5LcG9YZjRKMjRBRGk4ZnBPc0FabG5UUEZPNDNVVEhJR3haQzlzYXpnaWhBNWxzTHNseS1HUkhVTFJwNEVi?oc=5",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 32,
-    "titulo": "Comitê Gestor do Simples Nacional define ajustes de IBS e CBS e novas tabelas de alíquotas a partir de 2027 - Contadores.cnt.br",
-    "resumo": "Comitê Gestor do Simples Nacional define ajustes de IBS e CBS e novas tabelas de alíquotas a partir de 2027 Contadores.cnt.br",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "alto",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONFNhUDdqVnNZQmZNNnhGbjRiSzA1dEFtRWVUOGhkTkthVFBhV3daM1NTa3hFOUVfNElyY3VINFhOU0g1R1BWSWxqem9oUkFlMnJyNlVvSFItLWw3cjBqa3lmTV9KejVsZzRwZEVobHI3YXFPZ1V2d1Z0M0RIbWNiOGhWcVlFNm1oTWlnQnJZWFA2OEFwMl9yQzAtNUFKQ3ItcVhFY0tRVENVbVFBYjVKb2t6T1NuV0RKcVdHSFRGM1VuWUtQZFJ3YXNjODJ6WUptM3laWFhjV3I4aE5iYWNYR2t6SVQ2ang4RVVMVkFMcHJyZ1ZZTFR3ZkJyQ3dDLVVI?oc=5",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 33,
-    "titulo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25 - JOTA Info",
-    "resumo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25 JOTA Info",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUFFXME5nSlc2RUZmS0VsQTViSE0xVEdYM2t1bW02Vzl3bEZTcE5vRDJIM0laUDlldnhITnRlU2k2SWpVeXUxQjRRY0dCdS1BcGZOTUk3N0VQZDMzeFZnR3dDaGtNdlVTWndlWWRZUVNQSk1kNUI5MVRPWFo2STF0OWo4TWYzR29IX1ZsdGM2Ri1vV2R5LXo2XzZTYzVvYUF6WDBpUlJGQ2xndzZIcGdxcnF6R2hCSnhKVDZYbkxCWHBQRURZTFE?oc=5",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 34,
-    "titulo": "Receita restringe compensação cruzada da CBS, mas mantém uso de créditos de PIS e Cofins - Demarest",
-    "resumo": "Receita restringe compensação cruzada da CBS, mas mantém uso de créditos de PIS e Cofins Demarest",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2NBd3NwZGMtTm9sN3pLVWZ4RHZtTWJISDV1ejZ1SFIzN2RlSHk3N1VFQ0VSV0F1a3FSWWQya0xSa09WRmdvaW8wZmNTWnlDb1Buelp1QUh4Mnd6OTRoajZiWUthVzBpaHNlc25hVWpPTC1vTWhOdTFiT1l4bk1JTU0tZmFSby1YS1pWbDVLVTVzaTh1d1RtTlBXbVlYZVYzblJtc0NieVd4Q2lKLUVwcWZuVjRyZ0k?oc=5",
-    "data": "2026-12-23"
-  },
-  {
-    "id": 35,
-    "titulo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União - JOTA Info",
-    "resumo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União JOTA Info",
-    "setor": "geral",
-    "esfera": "reforma",
-    "uf": null,
-    "impacto": "baixo",
-    "fonte": "Google Noticias - Comite Gestor do IBS/CBS",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjktbzRJVThQOWNPV3Z0TU52MHNFbmkzbXZwaktERDhPY0htQVpIRFE4MEFRb0lfV3hHSTU4dHZyRTM2MnNlaTZhcHRpdFNVOWhvcldVaVpqY1ZBWnM4VzZHWGk1U2d2Q08wYzUxRjNNX2RsOEx6dzdib3RSb0tUSDNwalNYYXdrYlNZRy1lS2VjSjFfVm1UWjhVRVluM0YxWVdBNHg5VllxcXlYc2padEFzRjJOZ3JUaUZEWUlMUE9yUWlFRWMydEd4RnQwUQ?oc=5",
     "data": "2026-12-23"
   }
 ]
